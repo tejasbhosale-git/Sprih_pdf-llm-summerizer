@@ -1,0 +1,1528 @@
+{
+  "73": [
+    {
+      "question": "What is the recommended FMC-to-needle time for thrombolysis in STEMI management?",
+      "answer": "Less than 30 minutes."
+    },
+    {
+      "question": "Name two absolute contraindications for thrombolysis in STEMI management.",
+      "answer": "Intracranial hemorrhage and active internal bleeding."
+    },
+    {
+      "question": "What is the maximum dose of tenecteplase for STEMI thrombolysis?",
+      "answer": "50 mg, administered as a single bolus."
+    }
+  ],
+  "84": [
+    {
+      "question": "What is the primary goal in managing hypertensive emergencies?",
+      "answer": "The primary goal is gradual blood pressure reduction to avoid organ damage, with specific targets depending on the condition."
+    },
+    {
+      "question": "Which drugs are commonly used for hypertensive emergencies?",
+      "answer": "Common drugs include nicardipine, labetalol, nitroglycerin, and phentolamine, tailored to specific conditions like stroke, eclampsia, and aortic dissection."
+    },
+    {
+      "question": "What is the target blood pressure for ischemic stroke patients eligible for thrombolysis?",
+      "answer": "The target BP is <185/110 mm Hg for patients eligible for thrombolysis."
+    }
+  ],
+  "74": [
+    {
+      "question": "What is the primary characteristic of heart failure?",
+      "answer": "Heart failure is characterized by the heart's inability to meet metabolic demands despite compensatory mechanisms."
+    },
+    {
+      "question": "What are two diagnostic tools used for heart failure evaluation?",
+      "answer": "Echocardiography and MUGA scans are commonly used for heart failure evaluation."
+    },
+    {
+      "question": "How do sarcomeres align in volume overload versus pressure overload scenarios?",
+      "answer": "In volume overload, sarcomeres align in series, leading to dilatation, while in pressure overload, they align in parallel, causing concentric hypertrophy."
+    }
+  ],
+  "85": [
+    {
+      "question": "What is the most common risk factor for aortic dissection?",
+      "answer": "Systemic hypertension (HTN)."
+    },
+    {
+      "question": "What diagnostic tool is commonly used for detecting aortic dissection?",
+      "answer": "CT angiography is commonly used due to its sensitivity and specificity."
+    },
+    {
+      "question": "What are the Stanford classifications for aortic dissection?",
+      "answer": "Stanford A involves the ascending aorta, while Stanford B involves the descending aorta."
+    }
+  ],
+  "86": [
+    {
+      "question": "What are critical periods in embryology?",
+      "answer": "Critical periods are specific times during embryonic development when organs and systems form, and disruptions during these times can lead to congenital conditions."
+    },
+    {
+      "question": "Why is embryology important in pediatrics?",
+      "answer": "Embryology provides foundational knowledge to diagnose and manage congenital conditions and developmental disorders in pediatric patients."
+    },
+    {
+      "question": "What is a common focus of embryology in pediatric health?",
+      "answer": "A common focus is understanding how disruptions during organ formation can lead to congenital conditions."
+    }
+  ],
+  "75": [
+    {
+      "question": "What are the primary differences between left-sided and right-sided heart failure?",
+      "answer": "Left-sided heart failure causes pulmonary congestion and systemic hypoxia, while right-sided heart failure leads to systemic venous congestion, hepatomegaly, ascites, and peripheral edema."
+    },
+    {
+      "question": "What is the distinction between systolic and diastolic heart failure?",
+      "answer": "Systolic heart failure involves reduced contractility, whereas diastolic heart failure results from impaired ventricular relaxation and decreased compliance."
+    },
+    {
+      "question": "What are common causes of heart failure mentioned on page 75?",
+      "answer": "Common causes include valve regurgitation, stenosis, systemic hypertension, ischemic heart disease, and myocardial dysfunction."
+    }
+  ],
+  "76": [
+    {
+      "question": "What are common causes of acute decompensated heart failure (ADHF)?",
+      "answer": "Massive myocardial infarction, valvular regurgitation (e.g., mitral or tricuspid), pulmonary embolism, and infective endocarditis."
+    },
+    {
+      "question": "What is cardiac cachexia, and what are its contributing factors?",
+      "answer": "Cardiac cachexia is a severe wasting syndrome caused by malabsorption, anorexia, and protein catabolism due to chronic heart failure."
+    },
+    {
+      "question": "What are the backward and forward effects of chronic heart failure?",
+      "answer": "Backward effects include systemic congestion and pulmonary edema, while forward effects involve fatigue and reduced oxygenation."
+    }
+  ],
+  "87": [
+    {
+      "question": "What does the truncus arteriosus develop into during heart embryology?",
+      "answer": "The truncus arteriosus develops into the ascending aorta and pulmonary trunk."
+    },
+    {
+      "question": "What is the significance of cardiac looping in heart development?",
+      "answer": "Cardiac looping establishes left-right asymmetry in the heart during embryonic development, beginning in week 4."
+    },
+    {
+      "question": "Which embryonic structure contributes to the formation of the superior vena cava?",
+      "answer": "The right common cardinal vein forms the superior vena cava."
+    }
+  ],
+  "88": [
+    {
+      "question": "What is the embryological origin of the portal vein?",
+      "answer": "The portal vein is formed from vitelline veins and drains into liver sinusoids."
+    },
+    {
+      "question": "What happens to the umbilical vein during development?",
+      "answer": "The umbilical vein regresses and forms the ligamentum teres in adults."
+    },
+    {
+      "question": "How does the superior vena cava develop embryologically?",
+      "answer": "The superior vena cava develops from the anterior cardinal veins and venous anastomoses."
+    }
+  ],
+  "77": [
+    {
+      "question": "What is the primary role of the RAAS in compensatory mechanisms?",
+      "answer": "The RAAS promotes vasoconstriction, sodium and water retention, and aldosterone release to maintain blood pressure and cardiac output during stress."
+    },
+    {
+      "question": "How do ANP and BNP counteract the effects of RAAS and SNS?",
+      "answer": "ANP and BNP promote vasodilation and diuresis, reducing fluid overload and opposing the vasoconstrictive and fluid-retentive effects of RAAS and SNS."
+    },
+    {
+      "question": "What triggers the release of renin in the RAAS pathway?",
+      "answer": "Renin is released due to decreased renal perfusion, sympathetic nervous system activation, and reduced sodium load in the tubular lumen."
+    }
+  ],
+  "89": [
+    {
+      "question": "What is the role of the 6th pharyngeal arch in arterial development?",
+      "answer": "The 6th pharyngeal arch forms the proximal part of the pulmonary arteries and, on the left side, the ductus arteriosus."
+    },
+    {
+      "question": "What is a double aortic arch and its clinical significance?",
+      "answer": "A double aortic arch results from the persistence of the right dorsal aorta, forming a vascular ring that can compress the esophagus, causing dysphagia and dyspnea."
+    },
+    {
+      "question": "Which arteries arise from the 4th pharyngeal arch?",
+      "answer": "On the left, the 4th arch forms the aortic arch, while on the right, it forms the proximal part of the right subclavian artery."
+    }
+  ],
+  "78": [
+    {
+      "question": "What is ventricular remodeling, and how does it contribute to heart failure?",
+      "answer": "Ventricular remodeling involves structural changes like dilation, fibrosis, and loss of myocardial cells, which weaken the heart and reduce its ability to contract, ultimately leading to heart failure."
+    },
+    {
+      "question": "What are the key compensatory mechanisms activated during early cardiac dysfunction?",
+      "answer": "Key compensatory mechanisms include sympathetic nervous system activation, RAAS axis stimulation, ADH secretion, and endothelin production, which initially maintain cardiac output but later contribute to heart failure."
+    },
+    {
+      "question": "How do positive inotropic drugs help in heart failure management?",
+      "answer": "Positive inotropic drugs, such as digitalis and dobutamine, increase myocardial contractility, temporarily improving cardiac output and shifting the cardiac function curve toward normal."
+    }
+  ],
+  "90": [
+    {
+      "question": "What is the most common congenital cardiac anomaly?",
+      "answer": "Ventricular septal defect (VSD), which typically occurs in the membranous septum formed by the fusion of the primitive ventricle and bulbus cordis."
+    },
+    {
+      "question": "What causes a patent foramen ovale (PFO), and what are its clinical implications?",
+      "answer": "PFO is caused by the failure of the septum primum and septum secundum to fuse after birth. It can lead to paradoxical embolism, where venous thromboemboli enter systemic circulation through a right-to-left shunt."
+    },
+    {
+      "question": "What structures contribute to the formation of the interventricular septum?",
+      "answer": "The interventricular septum is formed by the muscular part, endocardial cushions, and the bulbar septum."
+    }
+  ],
+  "79": [
+    {
+      "question": "What are the key clinical features of Acute Decompensated Heart Failure (ADHF)?",
+      "answer": "Edema, congestion, hepatomegaly, dyspnea, orthopnea, and fatigue."
+    },
+    {
+      "question": "Which diagnostic tools are used to evaluate ADHF?",
+      "answer": "BNP levels, chest X-rays (e.g., pulmonary edema, pleural effusion), and echocardiography (e.g., chamber size, ejection fraction)."
+    },
+    {
+      "question": "What are the main treatment strategies for ADHF?",
+      "answer": "Diuretics (e.g., loop diuretics), vasodilators (e.g., nesiritide), and inotropes (e.g., dobutamine, milrinone)."
+    }
+  ],
+  "80": [
+    {
+      "question": "What is the primary goal of pharmacotherapy in chronic heart failure (CHF)?",
+      "answer": "To reduce preload and afterload, improve contractility, promote diuresis, and alleviate symptoms while preventing disease progression."
+    },
+    {
+      "question": "What is the mechanism of action of Digitalis in CHF management?",
+      "answer": "Digitalis inhibits Na+/K+ ATPase, leading to increased intracellular calcium, which enhances myocardial contractility. It also has vagomimetic effects, slowing heart rate."
+    },
+    {
+      "question": "What is the antidote for severe Digitalis toxicity?",
+      "answer": "Digibind is used for severe Digitalis poisoning, along with correcting underlying causes and managing arrhythmias with drugs like lignocaine or phenytoin."
+    }
+  ],
+  "91": [
+    {
+      "question": "What happens to the foramen ovale after birth?",
+      "answer": "The foramen ovale closes, redirecting blood flow from the right atrium to the lungs instead of bypassing to the left atrium."
+    },
+    {
+      "question": "What is the primary oxygenator in fetal circulation, and what replaces it after birth?",
+      "answer": "The placenta is the primary oxygenator in fetal circulation, and it is replaced by the lungs after birth."
+    },
+    {
+      "question": "What changes occur in the ductus arteriosus after birth?",
+      "answer": "The ductus arteriosus closes, stopping the shunting of blood from the pulmonary artery to the descending aorta."
+    }
+  ],
+  "81": [
+    {
+      "question": "What are the primary drug classes recommended for heart failure with reduced ejection fraction (HFrEF)?",
+      "answer": "ACE inhibitors, ARBs, beta-blockers, SGLT2 inhibitors, and MRAs are primary drugs for HFrEF."
+    },
+    {
+      "question": "What treatment options are available for advanced heart failure (NYHA III-IV)?",
+      "answer": "Options include CRT, ICD, heart transplant, and symptom management with diuretics and MRAs."
+    },
+    {
+      "question": "What lifestyle modifications are recommended for managing heart failure?",
+      "answer": "Exercise (90–150 minutes per week) and smoking cessation are key lifestyle modifications for heart failure management."
+    }
+  ],
+  "92": [
+    {
+      "question": "What is the prevalence of congenital heart diseases (CHD)?",
+      "answer": "CHD occurs in 6–8 per 1,000 live births."
+    },
+    {
+      "question": "What is the most common acyanotic and cyanotic congenital heart disease?",
+      "answer": "The most common acyanotic CHD is ventricular septal defect (VSD), and the most common cyanotic CHD is Tetralogy of Fallot (TOF)."
+    },
+    {
+      "question": "Which genetic syndromes are associated with congenital heart diseases?",
+      "answer": "Genetic syndromes like Down syndrome, Turner syndrome, and DiGeorge syndrome are associated with specific CHD types."
+    }
+  ],
+  "93": [
+    {
+      "question": "What are the main types of ventricular septal defects (VSDs)?",
+      "answer": "The main types of VSDs are perimembranous, muscular, and 'Swiss cheese' VSDs. Perimembranous VSDs are the most common, muscular VSDs often close spontaneously, and 'Swiss cheese' VSDs have a low chance of spontaneous closure."
+    },
+    {
+      "question": "What complications are associated with inlet VSDs?",
+      "answer": "Inlet VSDs are associated with an increased risk of mitral and aortic regurgitation."
+    },
+    {
+      "question": "What are common symptoms of hypoplastic left heart syndrome (HLHS)?",
+      "answer": "Symptoms of HLHS include tachypnea, failure to gain weight, and heart failure, often presenting within the first 1–4 weeks of life."
+    }
+  ],
+  "82": [
+    {
+      "question": "What are the two main types of hypertension?",
+      "answer": "Hypertension is classified into essential (primary) and secondary types."
+    },
+    {
+      "question": "What diagnostic methods are used for hypertension monitoring?",
+      "answer": "Ambulatory blood pressure monitoring (ABPM) and home-based blood pressure monitoring (HBPM) are key methods."
+    },
+    {
+      "question": "What imaging techniques help diagnose renal artery stenosis?",
+      "answer": "Angiography and Doppler ultrasound are used to identify renal artery stenosis."
+    }
+  ],
+  "94": [
+    {
+      "question": "What is the cardiothoracic ratio used for in VSD diagnosis?",
+      "answer": "The cardiothoracic ratio assesses heart size, with a ratio above 0.55 indicating abnormal enlargement."
+    },
+    {
+      "question": "What are common management strategies for ventricular septal defect (VSD)?",
+      "answer": "Management includes medical interventions like diuretics (e.g., furosemide) and surgical options such as patch repair."
+    },
+    {
+      "question": "What is a major complication of VSD involving right-to-left shunting?",
+      "answer": "A major complication is Streptococcus viridans endocarditis, which can occur due to shunt reversal."
+    }
+  ],
+  "83": [
+    {
+      "question": "What are some endocrine causes of hypertension discussed on page 83?",
+      "answer": "Endocrine causes include primary and secondary hyperaldosteronism, Cushing's syndrome, pheochromocytoma, and thyroid dysfunction."
+    },
+    {
+      "question": "What are key management strategies for hypertension caused by endocrine disorders?",
+      "answer": "Management includes pharmacological treatments like mineralocorticoid receptor antagonists and lifestyle modifications such as exercise and dietary sodium reduction."
+    },
+    {
+      "question": "What genetic syndromes related to hypertension are mentioned on page 83?",
+      "answer": "Liddle syndrome and Gordon syndrome are discussed, highlighting their unique pathophysiology and treatment approaches."
+    }
+  ],
+  "95": [
+    {
+      "question": "What are the main types of atrial septal defects (ASD)?",
+      "answer": "The main types of ASDs are ostium primum (lower atrial septum), ostium secundum (upper atrial septum, most common), and sinus venosus."
+    },
+    {
+      "question": "What is a key clinical feature of atrial septal defects (ASD)?",
+      "answer": "A key clinical feature is wide, fixed splitting of the second heart sound, often accompanied by murmurs."
+    },
+    {
+      "question": "Which syndromes are commonly associated with atrial septal defects (ASD)?",
+      "answer": "ASDs are associated with syndromes such as Down syndrome, fetal alcohol syndrome, and Ellis-van Creveld syndrome."
+    }
+  ],
+  "96": [
+    {
+      "question": "What is the pathophysiology of patent ductus arteriosus (PDA)?",
+      "answer": "PDA involves excessive blood flow from the aorta to the pulmonary artery, leading to increased blood entering the left atrium and complications like pneumonia."
+    },
+    {
+      "question": "Why is ibuprofen preferred for medical closure of PDA?",
+      "answer": "Ibuprofen is preferred due to its lower risk of side effects, particularly necrotizing enterocolitis (NEC), compared to other NSAIDs like indomethacin."
+    },
+    {
+      "question": "What are contraindications for NSAID use in PDA management?",
+      "answer": "Contraindications include thrombocytopenia, elevated serum creatinine (≥1.8 mg/dL), NEC, feed intolerance, and active bleeding."
+    }
+  ],
+  "97": [
+    {
+      "question": "What radiological appearance is associated with obstructive TAPVC?",
+      "answer": "The 'snowman' or 'figure of 8' appearance is associated with obstructive TAPVC."
+    },
+    {
+      "question": "Why is prostaglandin E infusion contraindicated in infra-cardiac TAPVC?",
+      "answer": "Prostaglandin E infusion is contraindicated because it increases pulmonary congestion by directing blood flow from the aorta into the pulmonary artery."
+    },
+    {
+      "question": "What condition is characterized by ground-glass appearance of lungs on X-ray?",
+      "answer": "Ground-glass appearance of lungs is seen in pulmonary congestion and Respiratory Distress Syndrome."
+    }
+  ],
+  "98": [
+    {
+      "question": "What is the definitive treatment for transposition of the great arteries (TGA)?",
+      "answer": "The arterial switch operation, also known as the Jatene procedure."
+    },
+    {
+      "question": "What temporary interventions are used to manage TGA before surgery?",
+      "answer": "Prostaglandin E1 to keep the ductus arteriosus open and balloon atrial septostomy (Rashkind procedure) to allow blood mixing."
+    },
+    {
+      "question": "What is the characteristic chest X-ray finding in TGA?",
+      "answer": "An 'egg on a string' appearance, where the heart shadow appears narrow with the great arteries positioned abnormally."
+    }
+  ],
+  "99": [
+    {
+      "question": "What is coarctation of the aorta (CoA)?",
+      "answer": "CoA is a congenital heart defect involving narrowing of the aortic arch, leading to systemic hypertension and collateral circulation."
+    },
+    {
+      "question": "What is 'Dock's Sign' in coarctation of the aorta?",
+      "answer": "'Dock's Sign' refers to inferior rib notching seen on X-rays, caused by dilated intercostal arteries compensating for restricted blood flow."
+    },
+    {
+      "question": "How is coarctation of the aorta managed?",
+      "answer": "Management includes balloon angioplasty, prostaglandin E infusion to maintain ductal patency, and surgical procedures like the Norwood operation."
+    }
+  ],
+  "100": [
+    {
+      "question": "What is atrialization of the right ventricle in tricuspid atresia?",
+      "answer": "Atrialization occurs when part of the right ventricular volume becomes part of the atrium due to septal leaflet abnormalities, leading to cyanosis and reduced pulmonary blood flow."
+    },
+    {
+      "question": "What does a box-shaped heart on X-ray indicate in tricuspid atresia?",
+      "answer": "It indicates right atrial enlargement caused by regurgitation and atrialization of the right ventricle, displacing the right heart border laterally."
+    },
+    {
+      "question": "What are the staged surgical treatments for tricuspid atresia?",
+      "answer": "Staged surgeries include the modified Blalock-Taussig shunt, Glenn shunt, and Fontan shunt to improve pulmonary blood flow and prevent left heart chamber overload."
+    }
+  ],
+  "101": [
+    {
+      "question": "What are the four components of Tetralogy of Fallot (ToF)?",
+      "answer": "Pulmonary stenosis, ventricular septal defect (VSD), overriding aorta, and right ventricular hypertrophy."
+    },
+    {
+      "question": "What is the primary cause of cyanosis in Tetralogy of Fallot?",
+      "answer": "Right-to-left shunting of blood due to pulmonary stenosis and VSD, leading to systemic hypoxia."
+    },
+    {
+      "question": "How does squatting help alleviate symptoms in Tetralogy of Fallot?",
+      "answer": "Squatting increases systemic vascular resistance, reducing the right-to-left shunt and improving oxygenation."
+    }
+  ],
+  "102": [
+    {
+      "question": "What is the primary surgical intervention for severe Tetralogy of Fallot?",
+      "answer": "Corrective heart surgery, including procedures like Blalock-Taussig and Waterson's shunts to improve pulmonary blood flow."
+    },
+    {
+      "question": "What imaging finding is characteristic of Tetralogy of Fallot?",
+      "answer": "The 'boot-shaped heart' appearance caused by right ventricular hypertrophy pushing up the apex."
+    },
+    {
+      "question": "What investigations are used to assess Tetralogy of Fallot?",
+      "answer": "ECG, echocardiography, and Doppler studies are used to evaluate the condition and guide treatment."
+    }
+  ],
+  "103": [
+    {
+      "question": "What are the four main processes in pharmacokinetics?",
+      "answer": "Absorption, distribution, metabolism, and excretion."
+    },
+    {
+      "question": "How do drugs typically exert their effects in the body?",
+      "answer": "Drugs interact with specific receptors to modulate physiological processes."
+    },
+    {
+      "question": "Why is understanding pharmacodynamics important in clinical practice?",
+      "answer": "It helps predict drug effects, optimize dosages, and improve therapeutic outcomes."
+    }
+  ],
+  "105": [
+    {
+      "question": "Why is understanding normal anatomy crucial in radiology?",
+      "answer": "Understanding normal anatomy is essential to accurately interpret radiological images and identify abnormalities."
+    },
+    {
+      "question": "What imaging techniques are commonly used to visualize anatomical structures?",
+      "answer": "Common imaging techniques include X-rays, CT scans, and MRIs."
+    },
+    {
+      "question": "How does radiology bridge the gap between theoretical anatomy and practical application?",
+      "answer": "Radiology connects theoretical anatomy with practical application by providing visual insights into anatomical structures for diagnosis and education."
+    }
+  ],
+  "106": [
+    {
+      "question": "What clinical conditions can arise from left atrium (LA) enlargement?",
+      "answer": "LA enlargement, such as in mitral stenosis, can compress the esophagus (causing dysphagia) or the left recurrent laryngeal nerve (leading to hoarseness, Ortner syndrome)."
+    },
+    {
+      "question": "Which part of the heart is most prone to trauma and why?",
+      "answer": "The right ventricle (RV) is the most anterior part of the heart and is most commonly injured in trauma due to its position."
+    },
+    {
+      "question": "What are the main borders and surfaces of the heart?",
+      "answer": "The heart has superior, inferior, left, and right borders, along with surfaces such as the diaphragmatic, sternocostal, and posterior surfaces, which include structures like the coronary sulcus and interventricular grooves."
+    }
+  ],
+  "107": [
+    {
+      "question": "What is the function of the infundibulum in the right ventricle?",
+      "answer": "The infundibulum reduces turbulence between the inflow and outflow tracts and guides blood to the atrioventricular orifice."
+    },
+    {
+      "question": "What is the triangle of Koch, and why is it significant?",
+      "answer": "The triangle of Koch is an anatomical region in the right atrium that contains the atrioventricular (AV) node, critical for cardiac conduction."
+    },
+    {
+      "question": "What is the role of the chordae tendineae in the right ventricle?",
+      "answer": "The chordae tendineae connect the papillary muscles to the tricuspid valve, preventing valve prolapse during ventricular contraction."
+    }
+  ],
+  "108": [
+    {
+      "question": "What are the three types of coronary artery dominance?",
+      "answer": "Right dominance (90%), left dominance (9%), and co-dominance (1%)."
+    },
+    {
+      "question": "Which artery supplies the anterior two-thirds of the interventricular septum?",
+      "answer": "The left anterior descending artery (LAD)."
+    },
+    {
+      "question": "What is the significance of the posterior interventricular artery (PIVA)?",
+      "answer": "PIVA supplies the posterior one-third of the interventricular septum and posterior walls of the ventricles, with its origin depending on coronary dominance."
+    }
+  ],
+  "109": [
+    {
+      "question": "What is the coronary sinus and where is it located?",
+      "answer": "The coronary sinus is a venous sinus about 3 cm long, located in the posterior coronary sulcus, and it opens into the smooth posterior wall of the right atrium."
+    },
+    {
+      "question": "Which veins are tributaries of the coronary sinus?",
+      "answer": "The tributaries of the coronary sinus are the great cardiac vein, middle cardiac vein, small cardiac vein, posterior vein of the left ventricle, and oblique vein of the left atrium."
+    },
+    {
+      "question": "What structure guards the opening of the coronary sinus into the right atrium?",
+      "answer": "The opening of the coronary sinus into the right atrium is guarded by the Thebesian valve."
+    }
+  ],
+  "110": [
+    {
+      "question": "What are the three main phases of surgical care?",
+      "answer": "Preoperative preparation, intraoperative techniques, and postoperative care."
+    },
+    {
+      "question": "Why is aseptic technique crucial in surgery?",
+      "answer": "Aseptic technique prevents infections and ensures a sterile environment, reducing complications."
+    },
+    {
+      "question": "What is a key strategy to mitigate surgical risks?",
+      "answer": "Using evidence-based practices and thorough patient monitoring."
+    }
+  ],
+  "1": [
+    {
+      "question": "What is the primary focus of physiology?",
+      "answer": "Physiology focuses on how biological systems function to sustain life and maintain homeostasis."
+    },
+    {
+      "question": "Why is physiology important in medicine?",
+      "answer": "Physiology provides a foundation for understanding health, disease, and medical interventions by studying the body's dynamic interactions."
+    },
+    {
+      "question": "What does physiology examine at the cellular level?",
+      "answer": "Physiology examines cellular processes and their role in maintaining overall body function and homeostasis."
+    }
+  ],
+  "2": [
+    {
+      "question": "What is the role of the SA node in the heart's conduction system?",
+      "answer": "The SA node acts as the dominant pacemaker, generating impulses at the highest rate (100/min) to initiate the heart's electrical activity."
+    },
+    {
+      "question": "What does the PR interval on an ECG represent?",
+      "answer": "The PR interval represents the time from the start of atrial depolarization to the start of ventricular depolarization, normally lasting 120–200 milliseconds."
+    },
+    {
+      "question": "Which part of the heart's conduction system has the fastest conduction velocity?",
+      "answer": "The Purkinje fibers have the fastest conduction velocity at 4 m/s, ensuring synchronized contraction of the ventricles."
+    }
+  ],
+  "3": [
+    {
+      "question": "What is the impact of mitral regurgitation on the cardiac cycle?",
+      "answer": "Mitral regurgitation eliminates true isovolumetric phases, leading to altered blood flow dynamics and reduced efficiency."
+    },
+    {
+      "question": "What does the Wiggers diagram illustrate in the cardiac cycle?",
+      "answer": "The Wiggers diagram shows pressure and volume changes during systole and diastole, including valve function and heart sounds."
+    },
+    {
+      "question": "How does mitral stenosis affect ventricular filling?",
+      "answer": "Mitral stenosis reduces passive ventricular filling, with 30% of filling being active and 70% rapid ejection."
+    }
+  ],
+  "4": [
+    {
+      "question": "What happens to pulmonary vasculature during hypoxia?",
+      "answer": "Pulmonary vasculature undergoes vasoconstriction during hypoxia, unlike other organs where hypoxia causes vasodilation."
+    },
+    {
+      "question": "What factors influence cardiac output and venous return?",
+      "answer": "Cardiac output and venous return are influenced by preload, afterload, contractility, venous tone, and total peripheral resistance."
+    },
+    {
+      "question": "What is the clinical method used to measure cardiac output?",
+      "answer": "Thermodilution or dye dilution methods are commonly used to measure cardiac output clinically."
+    }
+  ],
+  "5": [
+    {
+      "question": "What are Starling forces, and what do they regulate?",
+      "answer": "Starling forces regulate fluid movement across capillary membranes through hydrostatic and oncotic pressures, determining filtration and reabsorption."
+    },
+    {
+      "question": "Which factors contribute to edema formation?",
+      "answer": "Edema is caused by increased capillary pressure, permeability, interstitial oncotic pressure, or decreased plasma proteins."
+    },
+    {
+      "question": "Why do capillaries have the lowest flow velocity?",
+      "answer": "Capillaries have the lowest flow velocity due to their highest total cross-sectional area, which slows blood flow for efficient exchange."
+    }
+  ],
+  "6": [
+    {
+      "question": "What is mean arterial pressure (MAP) and how is it calculated?",
+      "answer": "MAP is the average pressure in arteries during one cardiac cycle, calculated as DBP + 1/3 PP."
+    },
+    {
+      "question": "What factors can cause inaccuracies in blood pressure measurement?",
+      "answer": "Inaccuracies can arise from small cuff size, thick calcified vessels, or improper technique."
+    },
+    {
+      "question": "How does Laplace's law relate to vessel tension and aneurysms?",
+      "answer": "Laplace's law states that tension increases with vessel radius, explaining higher rupture risks in dilated vessels like aneurysms."
+    }
+  ],
+  "7": [
+    {
+      "question": "What is the role of baroreceptors in blood pressure regulation?",
+      "answer": "Baroreceptors detect changes in blood pressure and help regulate it through neural reflexes, such as the carotid sinus reflex, which adjusts heart rate and vascular tone."
+    },
+    {
+      "question": "How do chemoreceptors influence blood pressure and respiration?",
+      "answer": "Peripheral chemoreceptors respond to low oxygen (PaO2 < 60 mmHg), high CO2, and low pH, while central chemoreceptors detect changes in brain interstitial fluid pH and CO2, driving adjustments in BP and respiration."
+    },
+    {
+      "question": "What are some vasoactive substances involved in blood pressure regulation?",
+      "answer": "Key vasoactive substances include urotensin (a potent vasoconstrictor), endothelin, natriuretic peptides (ANP, BNP, CNP), and vasopressin, which influence vascular tone and fluid balance."
+    }
+  ],
+  "8": [
+    {
+      "question": "What does symptomatology primarily focus on?",
+      "answer": "Symptomatology focuses on the presentation, progression, and recognition of symptoms related to a specific condition."
+    },
+    {
+      "question": "Why is recognizing early symptoms important in symptomatology?",
+      "answer": "Recognizing early symptoms is crucial because they may be subtle, and early detection can lead to timely intervention and improved outcomes."
+    },
+    {
+      "question": "How are symptom severity and disease progression related?",
+      "answer": "Symptom severity often correlates with disease progression, making it important for diagnosis and treatment planning."
+    }
+  ],
+  "9": [
+    {
+      "question": "What is the most common symptom of cardiac-related breathlessness in the ER?",
+      "answer": "Angina, characterized by retrosternal pain, radiation, and relief with sublingual nitrates within 5-10 minutes."
+    },
+    {
+      "question": "Which biomarker is specific for diagnosing heart failure?",
+      "answer": "BNP (Brain Natriuretic Peptide) and Pro-BNP are specific biomarkers for heart failure."
+    },
+    {
+      "question": "How can angina be differentiated from non-anginal pain?",
+      "answer": "Angina is typically exertional, retrosternal, relieved by rest or nitrates, and may be associated with palpitations or syncope, while non-anginal pain lacks these characteristics."
+    }
+  ],
+  "10": [
+    {
+      "question": "What is the primary cause of vasospastic or variant angina?",
+      "answer": "Coronary vasospasm, often triggered by stress, smoking, or recreational drugs like cocaine."
+    },
+    {
+      "question": "What are common physiological causes of palpitations?",
+      "answer": "Exercise, pregnancy, fever, and hyperdynamic states like thyrotoxicosis."
+    },
+    {
+      "question": "What are the main causes of edema discussed on page 10?",
+      "answer": "Cardiac, hepatic, and renal conditions."
+    }
+  ],
+  "11": [
+    {
+      "question": "What are the primary diagnostic tools for differentiating syncope from seizures?",
+      "answer": "Clinical examination, ECG, and echocardiography (including colored Doppler imaging)."
+    },
+    {
+      "question": "What are some structural causes of syncope mentioned in the text?",
+      "answer": "Congenital defects, arrhythmias, valvular defects, cardiomyopathies, and pericardial disorders."
+    },
+    {
+      "question": "What prodromal symptoms might indicate impending syncope?",
+      "answer": "Blackout or tunnel vision, transient loss of consciousness, and a sense of impending confusion."
+    }
+  ],
+  "12": [
+    {
+      "question": "What are the three primary techniques emphasized in the examination process?",
+      "answer": "Observation, palpation, and auscultation."
+    },
+    {
+      "question": "Why is correlating examination findings with patient history important?",
+      "answer": "It ensures accurate assessments and supports clinical decision-making."
+    },
+    {
+      "question": "What role does documentation play in the examination process?",
+      "answer": "Thorough documentation helps track findings and aids in treatment planning."
+    }
+  ],
+  "13": [
+    {
+      "question": "What are the primary sites for examining arterial pulse?",
+      "answer": "Central sites like carotid arteries and peripheral sites like radial arteries."
+    },
+    {
+      "question": "What are common causes of bradycardia and tachycardia?",
+      "answer": "Bradycardia can result from sleep, vagal stimulation, or heart blocks, while tachycardia may arise from exercise, anxiety, hyperthyroidism, or atrial fibrillation."
+    },
+    {
+      "question": "How can body temperature affect pulse rate?",
+      "answer": "Fever can increase pulse rate (tachycardia), while hypothermia can decrease it (bradycardia)."
+    }
+  ],
+  "14": [
+    {
+      "question": "What is the normal range for pulse pressure (PP)?",
+      "answer": "The normal range for pulse pressure is 30–60 mmHg."
+    },
+    {
+      "question": "What can asymmetrical or absent pulses indicate?",
+      "answer": "Asymmetrical or absent pulses may suggest conditions like arteriosclerosis or shock."
+    },
+    {
+      "question": "What is radio-femoral delay, and what does it signify?",
+      "answer": "Radio-femoral delay refers to a delay between radial and femoral pulses, which can indicate systemic circulatory issues or obstructive causes."
+    }
+  ],
+  "15": [
+    {
+      "question": "What is pulsus bisferiens, and what causes it?",
+      "answer": "Pulsus bisferiens is characterized by two systolic peaks and is often caused by severe aortic regurgitation."
+    },
+    {
+      "question": "What is an anacrotic pulse, and what condition is it associated with?",
+      "answer": "An anacrotic pulse is a delayed and weak pulse (parvus et tardus) associated with aortic stenosis."
+    },
+    {
+      "question": "What is the significance of the dicrotic notch in arterial pulse waveforms?",
+      "answer": "The dicrotic notch represents the closure of the aortic valve and is used to measure systolic and diastolic pressures."
+    }
+  ],
+  "16": [
+    {
+      "question": "What is pulsus alternans and its primary cause?",
+      "answer": "Pulsus alternans is a regular alternation in pulse amplitude, primarily caused by left ventricular systolic dysfunction."
+    },
+    {
+      "question": "What defines pulsus paradoxus, and what are its key mechanisms?",
+      "answer": "Pulsus paradoxus is a significant drop in systolic blood pressure during inspiration, caused by impaired ventricular filling, septal displacement, and reduced cardiac output."
+    },
+    {
+      "question": "What are some non-cardiovascular causes of pulsus paradoxus?",
+      "answer": "Non-cardiovascular causes include obesity and acidosis, which can affect respiratory and circulatory dynamics."
+    }
+  ],
+  "17": [
+    {
+      "question": "Why is the internal jugular vein (IJV) preferred over the external jugular vein (EJV) for measuring RA pressure?",
+      "answer": "The IJV is preferred because it is in a straight line with the right atrium and lacks valves, unlike the EJV."
+    },
+    {
+      "question": "What are 'cannon a-waves' and in which conditions are they observed?",
+      "answer": "'Cannon a-waves' are prominent RA pressure waves caused by atrial contraction against a closed tricuspid valve, observed in conditions like tricuspid stenosis and atrial fibrillation."
+    },
+    {
+      "question": "What is the significance of RA pressure changes during systole and diastole?",
+      "answer": "RA pressure changes reflect the dynamics of passive and active filling, as well as contraction, which are crucial for understanding cardiac function and diagnosing abnormalities."
+    }
+  ],
+  "18": [
+    {
+      "question": "What does an absent x-descent in jugular venous pulse (JVP) indicate?",
+      "answer": "It suggests impaired atrial relaxation or systolic dysfunction, often seen in conditions like tamponade or restrictive cardiomyopathy."
+    },
+    {
+      "question": "What is Kussmaul's sign, and what does it signify?",
+      "answer": "Kussmaul's sign is an increase in JVP during inspiration, indicating reduced RA compliance, often associated with constrictive pericarditis or restrictive cardiomyopathy."
+    },
+    {
+      "question": "How does restrictive cardiomyopathy affect RA pressure dynamics?",
+      "answer": "Restrictive cardiomyopathy leads to impaired RA relaxation and compliance, causing abnormal venous filling and altered JVP waveforms, such as a prominent y-descent."
+    }
+  ],
+  "19": [
+    {
+      "question": "What is a hyperdynamic apex beat, and what causes it?",
+      "answer": "A hyperdynamic apex beat is a strong and palpable beat caused by high cardiac output states, often due to increased blood volume during systole."
+    },
+    {
+      "question": "What does a sustained apex beat indicate?",
+      "answer": "A sustained apex beat is palpable throughout systole and is commonly associated with aortic stenosis or hypertension."
+    },
+    {
+      "question": "What is a double cardiac apex beat, and when does it occur?",
+      "answer": "A double cardiac apex beat occurs post-myocardial infarction due to necrotic areas and ballooning of the apex, both of which are palpable during systole."
+    }
+  ],
+  "20": [
+    {
+      "question": "What causes heart sounds during auscultation?",
+      "answer": "Heart sounds are primarily caused by the closure of heart valves during the cardiac cycle."
+    },
+    {
+      "question": "Where is the mitral valve best auscultated?",
+      "answer": "The mitral valve is best auscultated at the left fifth intercostal space, just medial to the mid-clavicular line."
+    },
+    {
+      "question": "What is the difference between systolic and diastolic murmurs?",
+      "answer": "Systolic murmurs occur during ventricular contraction, while diastolic murmurs occur during ventricular relaxation."
+    }
+  ],
+  "21": [
+    {
+      "question": "What causes a wide, fixed split in heart sounds?",
+      "answer": "A wide, fixed split is often caused by atrial septal defects (ASD), where the closure of the pulmonary valve (P2) is delayed regardless of respiration."
+    },
+    {
+      "question": "How does respiration affect heart sound splitting?",
+      "answer": "During inspiration, increased venous return delays pulmonary valve closure (P2), causing a physiological split. During expiration, the split narrows as P2 occurs earlier."
+    },
+    {
+      "question": "What is a paradoxical split in heart sounds?",
+      "answer": "A paradoxical split occurs when the aortic valve (A2) closure is delayed, making the split more pronounced during expiration rather than inspiration, often due to left bundle branch block or systemic hypertension."
+    }
+  ],
+  "22": [
+    {
+      "question": "What causes single heart sounds in severe aortic stenosis?",
+      "answer": "Severely calcified aortic valve leaflets fail to hit each other properly, producing a single heart sound."
+    },
+    {
+      "question": "Which congenital heart diseases are mentioned in relation to valve abnormalities?",
+      "answer": "Tetralogy of Fallot, Tricuspid Atresia, Pulmonary Atresia, Eisenmenger syndrome, and Truncus Arteriosus."
+    },
+    {
+      "question": "How does systemic hypertension affect arterial pressure and sound intensity?",
+      "answer": "Systemic hypertension increases arterial pressure, which can amplify sound intensity and affect pressure dynamics."
+    }
+  ],
+  "23": [
+    {
+      "question": "What causes ejection clicks in abnormal heart sounds?",
+      "answer": "Ejection clicks are caused by high pressure in early systole, sudden tension, or vibration in heart structures, often linked to conditions like aortic or pulmonary artery dilation and valve calcification."
+    },
+    {
+      "question": "What are some conditions associated with systolic heart sounds?",
+      "answer": "Conditions include mitral valve prolapse, aortic stenosis, pulmonary stenosis, and dilation or calcification of valve leaflets."
+    },
+    {
+      "question": "Why are ejection clicks high-pitched?",
+      "answer": "Ejection clicks are high-pitched due to the sudden stopping or tension in heart structures during early systole."
+    }
+  ],
+  "24": [
+    {
+      "question": "What is a systolic murmur and when does it occur?",
+      "answer": "A systolic murmur is a sound caused by turbulent blood flow during systole, occurring in mid-systole or late systole due to pressure gradients or structural defects."
+    },
+    {
+      "question": "What conditions can lead to systolic murmurs?",
+      "answer": "Conditions like ventricular septal defects (VSD), pulmonary hypertension, and functional stenosis can lead to systolic murmurs by causing turbulence or abnormal pressure gradients."
+    },
+    {
+      "question": "What is the pattern of a crescendo-decrescendo murmur?",
+      "answer": "A crescendo-decrescendo murmur starts softly, increases in intensity, and then decreases, often seen in mid-systolic murmurs."
+    }
+  ],
+  "25": [
+    {
+      "question": "What is a diastolic murmur, and what are its common causes?",
+      "answer": "A diastolic murmur occurs during heart relaxation (diastole) and is often caused by conditions like aortic regurgitation, mitral stenosis, or vascular abnormalities."
+    },
+    {
+      "question": "What is a Graham Steel murmur, and when does it occur?",
+      "answer": "A Graham Steel murmur is an early diastolic murmur caused by pulmonary regurgitation, often associated with pulmonary hypertension."
+    },
+    {
+      "question": "What is the difference between continuous murmurs and diastolic murmurs?",
+      "answer": "Continuous murmurs occur throughout both systole and diastole, often due to abnormal communication between arteries and veins, while diastolic murmurs are limited to the diastolic phase of the cardiac cycle."
+    }
+  ],
+  "26": [
+    {
+      "question": "How does respiration affect heart murmurs?",
+      "answer": "Inspiration increases blood flow to the right heart, enhancing right-sided murmurs, while expiration affects left-sided murmurs due to vasoconstriction and altered blood flow."
+    },
+    {
+      "question": "What maneuvers can influence heart murmurs?",
+      "answer": "Maneuvers like sustained hand grip, squatting, sudden standing, and supine positioning can alter chamber pressures and vascular resistance, impacting murmur intensity and direction."
+    },
+    {
+      "question": "What is the role of pressure gradients in heart murmurs?",
+      "answer": "Pressure gradients between chambers determine the direction and intensity of blood flow, which directly influences the characteristics of heart murmurs."
+    }
+  ],
+  "27": [
+    {
+      "question": "What is the primary focus of investigations in medical diagnosis?",
+      "answer": "The primary focus is selecting appropriate diagnostic tools based on clinical presentation to ensure accurate identification of underlying issues."
+    },
+    {
+      "question": "Why is evidence-based practice important in medical investigations?",
+      "answer": "It helps tailor investigations to individual patient needs, minimizing unnecessary procedures and optimizing diagnostic accuracy."
+    },
+    {
+      "question": "What types of methods are commonly used in medical investigations?",
+      "answer": "Common methods include imaging, laboratory tests, and physical examinations."
+    }
+  ],
+  "28": [
+    {
+      "question": "How is heart rate (HR) calculated using an ECG?",
+      "answer": "HR can be calculated by dividing 1500 by the RR interval in millimeters or by multiplying the number of QRS complexes in 6 seconds by 10."
+    },
+    {
+      "question": "What does the galvanometer in an ECG detect?",
+      "answer": "The galvanometer detects the electrical difference between two points, represented by exploring and reference electrodes."
+    },
+    {
+      "question": "What is the standard speed of ECG paper?",
+      "answer": "The standard speed of ECG paper is 25mm/sec."
+    }
+  ],
+  "29": [
+    {
+      "question": "What is the significance of ECG leads in cardiac assessment?",
+      "answer": "ECG leads help detect cardiac vectors and surface potentials, correlating specific leads with anatomical regions of the heart and associated coronary arteries."
+    },
+    {
+      "question": "Which coronary artery is associated with the inferior wall leads (II, III, aVF)?",
+      "answer": "The right coronary artery (RCA) is associated with the inferior wall leads (II, III, aVF)."
+    },
+    {
+      "question": "What is Einthoven's triangle used for in ECG interpretation?",
+      "answer": "Einthoven's triangle is used to understand the relationship between limb leads and cardiac vectors in the frontal plane."
+    }
+  ],
+  "30": [
+    {
+      "question": "What ECG finding is associated with cor pulmonale due to COPD?",
+      "answer": "P-wave abnormalities, such as height < 2.5mm and biphasic P-wave patterns, are indicative of cor pulmonale due to COPD."
+    },
+    {
+      "question": "What does a prolonged PR interval (>0.2 seconds) suggest on an ECG?",
+      "answer": "A prolonged PR interval can indicate conduction delays, such as atrioventricular (AV) block, which may be caused by conditions like CKD or missed dialysis."
+    },
+    {
+      "question": "What is the significance of a P-wave width >2.5mm on an ECG?",
+      "answer": "A P-wave width >2.5mm suggests left atrial enlargement, often associated with mitral valve lesions or other cardiac abnormalities."
+    }
+  ],
+  "31": [
+    {
+      "question": "What is the primary difference in depolarization patterns between RBBB and LBBB?",
+      "answer": "RBBB involves slow and late right ventricular depolarization, while LBBB delays left ventricular depolarization, starting from the septum."
+    },
+    {
+      "question": "What are some conditions associated with bundle branch blocks (RBBB and LBBB)?",
+      "answer": "Conditions include pulmonary embolism, pulmonary stenosis, aortic stenosis, and systemic hypertension."
+    },
+    {
+      "question": "What diagnostic criteria are used to identify bundle branch blocks?",
+      "answer": "Key criteria include QRS width, R-wave amplitude, axis deviation, and QRS morphology in specific leads."
+    }
+  ],
+  "32": [
+    {
+      "question": "What are some causes of ST segment elevation on an ECG?",
+      "answer": "Causes include acute myocardial infarction, pericarditis, myocarditis, pulmonary embolism, and Brugada syndrome."
+    },
+    {
+      "question": "What is the significance of Osborn waves on an ECG?",
+      "answer": "Osborn waves are associated with hypothermia and can indicate baseline elevation in the ST segment."
+    },
+    {
+      "question": "What are common non-ischemic causes of ST segment depression?",
+      "answer": "Non-ischemic causes include hypokalemia, subarachnoid hemorrhage, and constrictive pericarditis."
+    }
+  ],
+  "33": [
+    {
+      "question": "What are some ECG abnormalities associated with a left anterior descending (LAD) artery block?",
+      "answer": "T-wave inversion, ST depression, and changes in chest leads are common ECG abnormalities in LAD artery block."
+    },
+    {
+      "question": "What does a prolonged QT interval indicate in an ECG reading?",
+      "answer": "A prolonged QT interval indicates susceptibility to arrhythmias and represents an abnormality in the full cardiac repolarization cycle."
+    },
+    {
+      "question": "How can digitalis affect ECG readings?",
+      "answer": "Digitalis can cause hyperacute T-waves and changes in the QRS complex, contributing to repolarization abnormalities."
+    }
+  ],
+  "34": [
+    {
+      "question": "What is the heart rate range typically associated with bradyarrhythmias?",
+      "answer": "Bradyarrhythmias are associated with a heart rate below 60 beats per minute."
+    },
+    {
+      "question": "What is the Wenckebach phenomenon in second-degree AV block (Mobitz Type I)?",
+      "answer": "The Wenckebach phenomenon involves progressive prolongation of the PR interval until one impulse fails to conduct."
+    },
+    {
+      "question": "What are common causes of bradyarrhythmias?",
+      "answer": "Common causes include sinoatrial node dysfunction, ischemia, or drug effects such as digoxin toxicity."
+    }
+  ],
+  "35": [
+    {
+      "question": "What characterizes Mobitz Type II heart block?",
+      "answer": "Mobitz Type II is characterized by a fixed PR interval and a consistent conduction ratio, where some P-waves fail to produce QRS complexes."
+    },
+    {
+      "question": "What happens in third-degree heart block?",
+      "answer": "Third-degree heart block involves complete conduction failure, with independent atrial (P-P interval) and ventricular (R-R interval) rhythms, leading to bradycardia and hemodynamic instability."
+    },
+    {
+      "question": "What is the recommended treatment for third-degree heart block with hemodynamic instability?",
+      "answer": "A pacemaker is recommended for third-degree heart block when the patient is hemodynamically unstable."
+    }
+  ],
+  "36": [
+    {
+      "question": "What are common causes of atrial arrhythmias?",
+      "answer": "Hypoxia, abnormal sinoatrial node (SAN) automaticity, and re-entry loops."
+    },
+    {
+      "question": "What ECG characteristics are associated with atrial fibrillation?",
+      "answer": "Irregular R-R intervals, absence of distinct P-waves, and fibrillation waves (f-waves) in the baseline."
+    },
+    {
+      "question": "Why is anticoagulation therapy indicated in atrial fibrillation?",
+      "answer": "To prevent complications such as stroke caused by irregular atrial depolarization and blood clot formation."
+    }
+  ],
+  "37": [
+    {
+      "question": "What is torsades de pointes?",
+      "answer": "Torsades de pointes is a polymorphic ventricular tachycardia characterized by sinusoidal waveforms and shifting QRS morphologies on ECG, often caused by prolonged QT intervals."
+    },
+    {
+      "question": "Which drug classes are associated with QT prolongation and torsades de pointes?",
+      "answer": "Drug classes include antiarrhythmics (class IA, III), antibiotics (e.g., macrolides, fluoroquinolones), antipsychotics (e.g., haloperidol, ziprasidone), antidepressants (e.g., TCAs), antiemetics (e.g., ondansetron), and antifungals (e.g., azoles)."
+    },
+    {
+      "question": "What is the primary treatment for torsades de pointes?",
+      "answer": "The primary treatment includes magnesium sulfate for stabilization and defibrillation for unstable cases."
+    }
+  ],
+  "38": [
+    {
+      "question": "What is the preferred method for diagnosing invasive valvular disorders?",
+      "answer": "Transesophageal echocardiography (TEE) is preferred due to its better resolution."
+    },
+    {
+      "question": "What cardiac parameters can echocardiography assess using color Doppler imaging?",
+      "answer": "Echocardiography can assess ventricular systolic function, valvular defects, chamber size, septal abnormalities, and diastolic function."
+    },
+    {
+      "question": "What is ejection fraction (EF) used to measure in echocardiography?",
+      "answer": "Ejection fraction (EF) is used to measure systolic function of the ventricles."
+    }
+  ],
+  "39": [
+    {
+      "question": "What are some structural and functional vascular issues that can lead to heart failure?",
+      "answer": "Arrhythmias, congenital defects, hypertension (HTN), valvular defects, ischemic heart disease (IHD), cardiomyopathies, and pericardial disorders."
+    },
+    {
+      "question": "Which cardiovascular condition is associated with ischemic heart disease (IHD)?",
+      "answer": "Heart failure (HF) can result from ischemic heart disease (IHD)."
+    },
+    {
+      "question": "What role do valvular defects play in cardiovascular health?",
+      "answer": "Valvular defects can disrupt blood flow and contribute to heart failure by impairing the heart's structural and functional integrity."
+    }
+  ],
+  "40": [
+    {
+      "question": "What are the two main layers of the pericardium?",
+      "answer": "The pericardium consists of the fibrous layer and the serous layer, with the serous layer further divided into parietal and visceral components."
+    },
+    {
+      "question": "How does the pericardium affect cardiac function during inspiration?",
+      "answer": "During inspiration, the pericardium transmits intrathoracic pressure changes to the heart chambers, enhancing right ventricular filling while minimally affecting the left ventricle."
+    },
+    {
+      "question": "What is the function of the transverse and oblique sinuses in the pericardium?",
+      "answer": "The transverse and oblique sinuses accommodate venous return and allow for cardiac expansion, ensuring adequate stroke volume."
+    }
+  ],
+  "41": [
+    {
+      "question": "What are common causes of acute pericarditis?",
+      "answer": "Acute pericarditis can be caused by viral infections (e.g., Coxsackie virus), bacterial infections (e.g., Streptococcus pneumoniae), fungal infections (e.g., Histoplasma), autoimmune conditions, or post-myocardial infarction reactions."
+    },
+    {
+      "question": "What are the diagnostic criteria for acute pericarditis?",
+      "answer": "Diagnosis requires at least two of the following: pericardial chest pain, pericardial rub, ECG changes (e.g., PR depression, ST elevation), or evidence of pericardial effusion on echocardiography."
+    },
+    {
+      "question": "What treatments are used for acute pericarditis?",
+      "answer": "Treatment includes NSAIDs like aspirin, ibuprofen, or indomethacin, and colchicine to reduce inflammation and prevent recurrence."
+    }
+  ],
+  "42": [
+    {
+      "question": "What are the key complications discussed on page 42?",
+      "answer": "Cardiac tamponade and constrictive pericarditis."
+    },
+    {
+      "question": "What diagnostic tools are used for pericardial conditions?",
+      "answer": "Echocardiography and ECG are commonly used diagnostic tools."
+    },
+    {
+      "question": "What clinical signs are associated with pericardial complications?",
+      "answer": "Pulsus paradoxus, Beck's triad, ascites, and attenuated Y-descent are notable signs."
+    }
+  ],
+  "43": [
+    {
+      "question": "What are the three main types of cardiomyopathy?",
+      "answer": "Dilated, hypertrophic, and restrictive cardiomyopathy."
+    },
+    {
+      "question": "Which type of cardiomyopathy is most common and what dysfunction does it cause?",
+      "answer": "Dilated cardiomyopathy is the most common and causes systolic dysfunction."
+    },
+    {
+      "question": "What diagnostic tool is commonly used for cardiomyopathy and what does it assess?",
+      "answer": "Echocardiography is commonly used to assess ventricular function and compliance."
+    }
+  ],
+  "44": [
+    {
+      "question": "What is dilated cardiomyopathy (DCM)?",
+      "answer": "DCM is a condition where the ventricles of the heart dilate, leading to impaired systolic function and often resulting in heart failure."
+    },
+    {
+      "question": "What are common causes of dilated cardiomyopathy?",
+      "answer": "Causes include viral infections (e.g., Coxsackie virus), autoimmune diseases, toxins like alcohol and chemotherapy drugs, and genetic mutations."
+    },
+    {
+      "question": "How is dilated cardiomyopathy diagnosed?",
+      "answer": "Diagnosis involves imaging like echocardiography showing reduced ejection fraction, and histological findings such as hypertrophied myocytes and fibrosis."
+    }
+  ],
+  "45": [
+    {
+      "question": "What is the primary pathogenesis of restrictive cardiomyopathy (RCMP)?",
+      "answer": "RCMP is caused by infiltration or fibrosis of the myocardium, leading to reduced myocardial compliance and diastolic dysfunction."
+    },
+    {
+      "question": "What are common symptoms of restrictive cardiomyopathy?",
+      "answer": "Symptoms include dyspnea on exertion, ascites, macroglossia, raccoon eyes, and tender hepatomegaly."
+    },
+    {
+      "question": "Which diagnostic tools are used for restrictive cardiomyopathy?",
+      "answer": "Diagnostic tools include ECG (low voltage, conduction blocks), echocardiography (wall thickening and texture patterns), and genetic testing for specific mutations."
+    }
+  ],
+  "46": [
+    {
+      "question": "What are the primary genetic causes of hypertrophic cardiomyopathy (HCM)?",
+      "answer": "HCM is caused by mutations in sarcomere protein genes, including beta-myosin heavy chain (35-50%), myosin-binding protein C (15-25%), and cardiac troponin T (15-20%)."
+    },
+    {
+      "question": "What maneuvers increase the murmur intensity in hypertrophic cardiomyopathy?",
+      "answer": "Maneuvers that decrease preload, such as sudden standing, Valsalva, or amyl nitrate inhalation, increase the murmur intensity in HCM."
+    },
+    {
+      "question": "What are the contraindicated drugs in hypertrophic cardiomyopathy?",
+      "answer": "Drugs like digoxin, nitrates, beta-agonists, and diuretics are contraindicated in HCM as they can worsen obstruction or preload issues."
+    }
+  ],
+  "47": [
+    {
+      "question": "What is Takotsubo cardiomyopathy and what triggers it?",
+      "answer": "Takotsubo cardiomyopathy is stress-induced cardiomyopathy often triggered by emotional stress, predominantly affecting post-menopausal women."
+    },
+    {
+      "question": "What imaging feature is characteristic of Takotsubo cardiomyopathy?",
+      "answer": "Apical ballooning is a characteristic feature of Takotsubo cardiomyopathy seen on echocardiography."
+    },
+    {
+      "question": "What are common ECG findings in Takotsubo cardiomyopathy?",
+      "answer": "ECG findings include ST segment depression, T-wave inversion, and generalized ischemic changes, particularly in apical leads."
+    }
+  ],
+  "48": [
+    {
+      "question": "What is the primary cause of acute rheumatic fever (ARF)?",
+      "answer": "ARF is caused by an immune response to Group A Streptococcus infections, often involving molecular mimicry between bacterial antigens and human tissues."
+    },
+    {
+      "question": "What are the major clinical features of acute rheumatic fever (ARF)?",
+      "answer": "Major features include migratory polyarthritis, carditis (pancarditis), subcutaneous nodules, and erythema marginatum."
+    },
+    {
+      "question": "What histological finding is characteristic of rheumatic carditis?",
+      "answer": "Aschoff bodies, which are granulomas with lymphocytes and macrophages, are characteristic of rheumatic carditis."
+    }
+  ],
+  "49": [
+    {
+      "question": "What are the minor criteria for diagnosing rheumatic fever?",
+      "answer": "Minor criteria include fever (>38°C), elevated ESR (>30) or CRP (>3), and evidence of recent streptococcal infection (e.g., positive throat culture or rising ASO titers)."
+    },
+    {
+      "question": "How is long-term prophylaxis determined for rheumatic fever patients?",
+      "answer": "Prophylaxis duration depends on the presence of carditis and valvular disease, ranging from 5 years to lifelong, with benzathine penicillin administered every 3 weeks."
+    },
+    {
+      "question": "What is the diagnostic requirement for an initial episode of rheumatic fever?",
+      "answer": "An initial episode requires either 2 major criteria or 1 major and 2 minor criteria, with exceptions for conditions like Sydenham chorea."
+    }
+  ],
+  "50": [
+    {
+      "question": "What are Duke's criteria for diagnosing infective endocarditis?",
+      "answer": "Duke's criteria include major factors like positive blood cultures and evidence of endocardial involvement, and minor factors such as fever, vascular phenomena, and immune phenomena."
+    },
+    {
+      "question": "Which organisms commonly cause infective endocarditis?",
+      "answer": "Common causative organisms include Staphylococcus aureus, Streptococcus viridans, Enterococci, and HACEK group bacteria."
+    },
+    {
+      "question": "What are the hallmark features of infective endocarditis vegetations?",
+      "answer": "Vegetations are bulky, friable, irregular, and consist of fibrin, platelets, and abundant organisms. They typically occur along valve cusps."
+    }
+  ],
+  "51": [
+    {
+      "question": "What are the components of the mitral valve?",
+      "answer": "The mitral valve consists of the annulus, two leaflets (anterior and posterior), chordae tendineae, and papillary muscles (anterolateral and posteromedial)."
+    },
+    {
+      "question": "What is the risk associated with posteromedial papillary muscle rupture?",
+      "answer": "Rupture of the posteromedial papillary muscle, which has a single blood supply from the RCA, may lead to acute mitral regurgitation."
+    },
+    {
+      "question": "What are the abnormalities associated with the aortic valve?",
+      "answer": "Abnormalities include bicuspid valves (risk of stenosis and failure) and quadricuspid valves (risk of aortic regurgitation and diastolic reflux failure)."
+    }
+  ],
+  "52": [
+    {
+      "question": "What are the main classifications of aortic stenosis (AS)?",
+      "answer": "Aortic stenosis is classified as mild-moderate (asymptomatic LVH), severe (symptomatic LVH), and very severe (high transvalvular gradient and velocity)."
+    },
+    {
+      "question": "What are common symptoms of severe aortic stenosis?",
+      "answer": "Symptoms include exertional syncope, angina, dyspnea, and poor prognosis in advanced stages."
+    },
+    {
+      "question": "What diagnostic tools are used to assess aortic stenosis severity?",
+      "answer": "Echocardiography, transvalvular gradient measurement, and dobutamine stress tests are commonly used."
+    }
+  ],
+  "53": [
+    {
+      "question": "What is the hallmark murmur of aortic regurgitation?",
+      "answer": "A decrescendo early diastolic murmur."
+    },
+    {
+      "question": "What are key physical signs of severe aortic regurgitation?",
+      "answer": "Corrigan’s pulse (water hammer pulse), Quincke’s sign (pulsatile liver), and Becker’s sign (pulsatile retinal arteries)."
+    },
+    {
+      "question": "What diagnostic tools are used for aortic regurgitation?",
+      "answer": "Echocardiography and ECG are primary diagnostic tools for assessing severity and cardiac changes."
+    }
+  ],
+  "54": [
+    {
+      "question": "What is the primary cause of mitral stenosis?",
+      "answer": "Rheumatic heart disease (RHD) is the primary cause of mitral stenosis."
+    },
+    {
+      "question": "What are common symptoms of severe mitral stenosis?",
+      "answer": "Symptoms include dyspnea, pulmonary hypertension, atrial fibrillation, and complications like left atrial thrombus or pulmonary embolism."
+    },
+    {
+      "question": "How is mitral stenosis diagnosed?",
+      "answer": "Diagnosis involves auscultation for murmurs (e.g., mid-diastolic murmur) and imaging to assess valve thickening and reduced valve area."
+    }
+  ],
+  "55": [
+    {
+      "question": "What are common chest X-ray findings in mitral stenosis?",
+      "answer": "Left atrial enlargement, Kerley B lines, straightening of the left heart border, and elevation of the left mainstem bronchus."
+    },
+    {
+      "question": "What is the Abascal echocardiographic score used for?",
+      "answer": "It predicts the success of percutaneous balloon mitral valvotomy (PBMV). A score ≤8 indicates a favorable outcome, while >8 suggests surgery is recommended."
+    },
+    {
+      "question": "What are the indications for mitral valve replacement (MVR)?",
+      "answer": "Severely calcified or damaged stenotic valves, moderate/severe mitral stenosis with thrombus in the left atrium despite anticoagulation therapy."
+    }
+  ],
+  "56": [
+    {
+      "question": "What is mitral regurgitation (MR)?",
+      "answer": "MR is a condition where the mitral valve fails to close properly, allowing blood to flow backward into the left atrium during systole."
+    },
+    {
+      "question": "How does acute mitral regurgitation differ from chronic MR?",
+      "answer": "Acute MR leads to elevated left atrial pressure and pulmonary edema due to lack of adaptation, while chronic MR involves atrial remodeling that buffers regurgitant volume but causes progressive dysfunction."
+    },
+    {
+      "question": "What treatment is used for severe mitral regurgitation?",
+      "answer": "Severe MR may be treated with interventions like MitraClip, which grasps the free edges of the mitral valve to restore function."
+    }
+  ],
+  "57": [
+    {
+      "question": "What is the primary cause of mitral valve prolapse (MVP)?",
+      "answer": "A deficiency in collagen, leading to structural changes in the mitral valve."
+    },
+    {
+      "question": "What are common symptoms of mitral valve prolapse (MVP)?",
+      "answer": "Chest pain, palpitations, and a late systolic crescendo-decrescendo murmur."
+    },
+    {
+      "question": "When is surgery recommended for mitral valve prolapse (MVP)?",
+      "answer": "Surgery is recommended for severe mitral regurgitation (MR) with left ventricular ejection fraction (LVEF) < 60% or worsening symptoms."
+    }
+  ],
+  "58": [
+    {
+      "question": "What is Carvallo's sign, and what condition is it associated with?",
+      "answer": "Carvallo's sign is the accentuation of tricuspid regurgitation murmur during inspiration, associated with tricuspid regurgitation."
+    },
+    {
+      "question": "What is the most common cause of pulmonary valve stenosis?",
+      "answer": "The most common cause of pulmonary valve stenosis is congenital defects."
+    },
+    {
+      "question": "What treatment is commonly used for pulmonary valve stenosis?",
+      "answer": "Pulmonary valve stenosis is often treated with percutaneous balloon valvotomy."
+    }
+  ],
+  "59": [
+    {
+      "question": "Which coronary artery primarily supplies the sinoatrial (SA) and atrioventricular (AV) nodes?",
+      "answer": "The right coronary artery (RCA) primarily supplies the SA and AV nodes."
+    },
+    {
+      "question": "Why is the left anterior descending artery (LAD) referred to as the 'widowmaker'?",
+      "answer": "The LAD is called the 'widowmaker' due to its critical role in supplying the anterior wall of the heart, and infarctions here can be highly fatal."
+    },
+    {
+      "question": "How can ECG findings help localize myocardial infarctions?",
+      "answer": "ECG findings indicate infarct locations by showing changes in specific leads corresponding to affected arteries and myocardial regions."
+    }
+  ],
+  "60": [
+    {
+      "question": "Why does most coronary blood flow occur during diastole?",
+      "answer": "During systole, the aortic valve partially blocks coronary blood flow, and the contracting myocardium compresses coronary arteries, limiting flow to only 30%. Diastole allows unobstructed blood flow."
+    },
+    {
+      "question": "What role does adenosine play in coronary blood flow regulation during stress or exercise?",
+      "answer": "Adenosine, released from ATP, vasodilates coronary arteries by activating A2A receptors, increasing blood flow up to five times the resting rate to meet oxygen and nutrient demands."
+    },
+    {
+      "question": "What are the modifiable risk factors for atherosclerosis?",
+      "answer": "Modifiable risk factors include hypertension, tobacco smoking, dyslipidemia (high LDL, low HDL), and diabetes."
+    }
+  ],
+  "61": [
+    {
+      "question": "What are the key processes contributing to plaque rupture in atherosclerosis?",
+      "answer": "Intraplaque hemorrhage, neovascularization, endothelial dysfunction, and destruction of the fibrous cap contribute to plaque rupture."
+    },
+    {
+      "question": "Which risk factors for atherosclerosis are modifiable?",
+      "answer": "Modifiable risk factors include smoking, dyslipidemia, diabetes, obesity, and physical inactivity."
+    },
+    {
+      "question": "How do statins help stabilize atherosclerotic plaques?",
+      "answer": "Statins lower LDL cholesterol, reduce inflammation, and decrease macrophage activity, which stabilizes plaques and reduces cardiovascular risk."
+    }
+  ],
+  "62": [
+    {
+      "question": "What is coronary ostial stenosis and its impact on perfusion?",
+      "answer": "Coronary ostial stenosis is the narrowing of the coronary artery opening, reducing blood flow from the aorta to the coronary arteries, leading to ischemia."
+    },
+    {
+      "question": "What is the coronary slow flow phenomenon?",
+      "answer": "The coronary slow flow phenomenon is characterized by slow movement of contrast in coronary angiograms, often linked to microvascular angina and endothelial dysfunction."
+    },
+    {
+      "question": "How does isolated hypoxemia contribute to ischemia?",
+      "answer": "Isolated hypoxemia, caused by conditions like anemia, CO poisoning, or chronic lung diseases, leads to impaired oxygen delivery and increased vascular resistance, resulting in exertional chest pain."
+    }
+  ],
+  "63": [
+    {
+      "question": "What distinguishes stable angina from unstable angina?",
+      "answer": "Stable angina occurs during exertion and is relieved by rest or nitrates, while unstable angina can occur at rest, is unpredictable, and may indicate severe ischemia or myocardial infarction."
+    },
+    {
+      "question": "What are common ECG changes associated with angina?",
+      "answer": "Stable angina may show ST-segment depression during exertion, while unstable angina or myocardial infarction can present with ST-segment elevation or depression."
+    },
+    {
+      "question": "What is the coronary steal phenomenon related to nitrates?",
+      "answer": "Coronary steal refers to blood being shunted to other coronary vessels undergoing vasodilation, potentially worsening ischemia in affected areas."
+    }
+  ],
+  "64": [
+    {
+      "question": "What is the purpose of stress testing in chronic stable angina?",
+      "answer": "Stress testing evaluates myocardial ischemia by detecting ST-segment changes, perfusion defects, or wall motion abnormalities during exercise or pharmacological stress."
+    },
+    {
+      "question": "What imaging techniques are used to detect ischemia in chronic stable angina?",
+      "answer": "Myocardial perfusion imaging with Thallium-201 or Technetium-99 and cardiac MRI are used to identify ischemic defects and assess coronary artery stenosis."
+    },
+    {
+      "question": "How do vasodilators like adenosine aid in myocardial perfusion imaging?",
+      "answer": "Adenosine increases blood flow in normal coronary arteries more than in stenosed ones, creating detectable perfusion defects on imaging."
+    }
+  ],
+  "65": [
+    {
+      "question": "What is the most accurate test to detect significant coronary artery disease (CAD)?",
+      "answer": "Coronary angiogram is the most accurate test to detect significant CAD and identify the anatomic location of blockages."
+    },
+    {
+      "question": "What are key components of medical management for stable angina?",
+      "answer": "Key components include beta-blockers, aspirin, statins, nitrates, and lifestyle changes such as smoking cessation, DASH diet, and daily exercise."
+    },
+    {
+      "question": "What is the role of the TIMI and GRACE scores in stable angina management?",
+      "answer": "These scores assess risk and guide treatment decisions, such as whether to pursue invasive procedures or optimize medical therapy."
+    }
+  ],
+  "66": [
+    {
+      "question": "What is the critical time window for reperfusion in myocardial infarction to salvage at-risk myocardium?",
+      "answer": "Reperfusion should ideally be performed within 3 hours of symptom onset."
+    },
+    {
+      "question": "What are the key cellular changes during myocardial ischemia?",
+      "answer": "Cellular changes include mitochondrial swelling, disappearance of glycogen granules, sarcolemmal disruption, and formation of blebs."
+    },
+    {
+      "question": "What distinguishes STEMI from NSTEMI in terms of ischemia and infarction?",
+      "answer": "STEMI involves total transmural ischemia, while NSTEMI is characterized by partial subendocardial ischemia."
+    }
+  ],
+  "67": [
+    {
+      "question": "What are the gross changes in myocardial infarction tissue at 4-7 days?",
+      "answer": "The infarct appears as yellow-tan softening with pale, unstained zones."
+    },
+    {
+      "question": "What histological changes occur in myocardial infarction tissue within 12-24 hours?",
+      "answer": "Dark mottling is seen grossly, with hypereosinophilia, loss of nuclei, and chromatin condensation histologically."
+    },
+    {
+      "question": "What marks the completion of myocardial infarction healing by 2-8 weeks?",
+      "answer": "Dense collagenous scar formation with increased collagen deposition and contraction of fibrous tissue."
+    }
+  ],
+  "68": [
+    {
+      "question": "What are common complications of reperfusion therapy in myocardial infarction?",
+      "answer": "Complications include microvascular injury, calcium overload leading to arrhythmias, oxidative stress, apoptosis via mitochondrial permeability changes, and inflammation mediated by neutrophils."
+    },
+    {
+      "question": "What distinguishes stunned myocardium from myocardial hibernation?",
+      "answer": "Stunned myocardium occurs after acute ischemia and reperfusion, showing delayed recovery, while myocardial hibernation results from chronic sublethal ischemia, leading to reduced metabolism and hypocontractility."
+    },
+    {
+      "question": "What are clinical features of silent myocardial infarction?",
+      "answer": "Silent MI may present with profuse sweating, syncope, pulmonary edema, hypotension, oliguria, and acute confusional states, often seen in elderly or diabetic patients."
+    }
+  ],
+  "69": [
+    {
+      "question": "Which coronary arteries are commonly involved in myocardial infarctions as identified on ECG?",
+      "answer": "The right coronary artery (RCA) and left circumflex artery (LCX) are commonly involved in myocardial infarctions."
+    },
+    {
+      "question": "What ECG changes are associated with posterior myocardial infarctions?",
+      "answer": "Posterior MIs show high R-waves and ST depression in leads V1-V3."
+    },
+    {
+      "question": "Why is right ventricular ischemia challenging to localize on ECG?",
+      "answer": "Right ventricular ischemia is poorly localized on ECG due to its subtle or non-specific changes."
+    }
+  ],
+  "70": [
+    {
+      "question": "What is the significance of Troponin I (Trop-I) in diagnosing myocardial infarction?",
+      "answer": "Troponin I rises within 3 hours of an MI, peaks at 10–14 days, and is a key biomarker for diagnosing myocardial infarction."
+    },
+    {
+      "question": "What imaging techniques are used to assess myocardial infarction?",
+      "answer": "Techniques include echocardiography, radionuclide scans (e.g., Technetium-99 and Thallium), and MRI with gadolinium contrast."
+    },
+    {
+      "question": "How is myocardial infarction classified?",
+      "answer": "MI is classified into six types, including Type 1 (spontaneous MI due to ischemia), Type 4b (MI due to stent thrombosis), and Type 5 (MI associated with CABG)."
+    }
+  ],
+  "71": [
+    {
+      "question": "What are the major complications of myocardial infarction (MI)?",
+      "answer": "Complications include cardiac arrhythmias, ventricular aneurysms, thrombus formation, contractile dysfunction, pulmonary edema, cardiogenic shock, cardiac rupture, and sudden cardiac death."
+    },
+    {
+      "question": "What is Dressler's syndrome and when does it occur post-MI?",
+      "answer": "Dressler's syndrome is an immune-mediated pericarditis caused by anti-myocardial antibodies reacting with pericardial antigens. It typically occurs 2–4 weeks after MI."
+    },
+    {
+      "question": "How does ventricular aneurysm form after MI?",
+      "answer": "Ventricular aneurysm forms due to thinning and fibrosis of infarcted myocardial tissue, which bulges paradoxically during systole because it fails to contract."
+    }
+  ],
+  "72": [
+    {
+      "question": "What is the first step in managing Acute Coronary Syndrome (ACS)?",
+      "answer": "Stabilization with anticoagulation and risk stratification using tools like TIMI and GRACE scores."
+    },
+    {
+      "question": "What are the benefits of high-intensity statins in ACS management?",
+      "answer": "They reduce ischemic events, peri-PCI myocardial infarctions, and contrast-induced nephropathy."
+    },
+    {
+      "question": "What distinguishes the management of high-risk vs low-risk ACS patients?",
+      "answer": "High-risk patients (e.g., TIMI ≥ 3, GRACE > 109) require invasive strategies like angiography, while low-risk patients may follow conservative management."
+    }
+  ]
+}

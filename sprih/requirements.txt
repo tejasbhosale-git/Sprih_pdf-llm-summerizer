@@ -1,0 +1,10 @@
+requests>=2.32.0
+python-dotenv>=1.0.1
+pypdf>=5.0.0
+Pillow>=10.4.0
+pypdfium2>=4.30.0
+faiss-cpu>=1.8.0
+sentence-transformers>=3.2.1
+openai>=1.30.0
+
+

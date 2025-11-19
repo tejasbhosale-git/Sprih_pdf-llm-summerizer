@@ -1,0 +1,104 @@
+
+****** Result for Image/Page 1 ******
+PDF Information Extraction
+Pipeline Using LLMs
+• Objective
+Build a complete pipeline to extract structured, meaningful information from a
+100-page text-based PDF using large language models (LLMs).
+The pipeline should generate per-page output:
+A summary
+• V Study flashcards
+• V Search queries
+• V Curated image URLs
+* Input
+Link =
+usp=sharing
+A 100-page text-based PDF document (provided to the candidate).
+link = https://drive.google.com/file/d/1h9U-2MPlefK0spBx0hFrkMEuswtcHbz9/view?
+usp=sharing
+
+• Output (Per Page)
+• * Summary (50-100 words)
+• & 3+ Flashcards (Q&A format)
+• A Search query for images
+• A 5-10 image URLs
+& Tasks
+1. Prompt Engineering
+PDF Information Extraction Pipeline Using LLMs
+****** Result for Image/Page 2 ******
+• Design effective prompts for each task:
+• Summarization
+• Flashcard generation
+• Search query generation
+• Avoid simple prompts—craft prompts that guide the LLM for contextual
+understanding.
+› Document your prompt strategy, rationale, and iterations
+2. Page Summarization
+• Extract and summarize each page using an LLM
+• Summary should be concise (50-100 words)
+• Use prompts that emphasize key ideas and structure
+3. Flashcard Generation
+• Generate at least 3 question-answer pairs per page
+• Prioritize key concepts, definitions, and facts
+• Ensure usefulness for revision and learning
+4. Search Query & Image Retrieval
+• Generate a relevant image search query per page
+• Fetch 5-10 image URLs using:
+• Google Custom Search API
+• Bing Search API
+• SerpAPI (recommended)
+• Query should be specific yet broad enough for rich results
+5. Pipeline Integration
+• Fully automated pipeline:
+• Input: PDF
+PDF Information Extraction Pipeline Using LLMs
+****** Result for Image/Page 3 ******
+• Output: Summaries, flashcards, queries, image URLs
+• Include:
+• Error handling
+• Logging
+• Efficiency for long documents
+i Technical Requirements
+• Language: Python
+• LLM: GPT-4, GPT-3.5, Claude, etc.
+• Image API: Google CSE, SerpAPI, Bing
+• Dependencies: Use requirements.txt
+Deliverables
+Code
+• • Modular, well-documented source code
+README.md With:
+• Setup & run instructions
+• API key setup
+• Overview of approach
+Output Files (/outputs )
+• summaries.csv/json
+flashcards.csv/json
+• image_queries.csv/json
+Prompt Documentation (/prompts )
+• Full prompt text for each task
+• Rationale behind design
+• Iterations and testing insights
+PDF Information Extraction Pipeline Using LLMs
+****** Result for Image/Page 4 ******
+V Evaluation Criteria
+Category
+Functionality
+Prompt Design
+LLM Integration
+Code Quality
+Performance
+Creativity
+Description
+Does the pipeline produce correct, complete results?
+Are prompts effective, contextual, well-justified?
+Strategic and efficient use of LLM capabilities?
+Clean, modular, maintainable, documented code?
+Can it process long PDFs efficiently and robustly?
+Any innovative features or clever approaches?
+Submission Instructions
+• Send a zip formatted file containing all the Deliverables
+• Include:
+README
+• Output files
+• = Prompt documentation
+PDF Information Extraction Pipeline Using LLMs

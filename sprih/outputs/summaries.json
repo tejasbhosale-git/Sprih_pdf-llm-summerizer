@@ -1,0 +1,547 @@
+{
+  "73": {
+    "summary": "Page 73 focuses on the management of STEMI (ST-Elevation Myocardial Infarction) with emphasis on reperfusion strategies, including thrombolysis and PCI (Percutaneous Coronary Intervention). It outlines drug protocols, timing benchmarks (e.g., FMC-to-needle <30 mins, FMC-to-device <90 mins), and contraindications for thrombolysis. Drugs like streptokinase, alteplase, reteplase, and tenecteplase are detailed with dosage and administration guidelines. Absolute and relative contraindications for thrombolysis are also discussed, such as intracranial hemorrhage, recent surgeries, or severe hypertension. Rescue PCI is recommended for failed thrombolysis outcomes.",
+    "source_query": "Summarize page 73 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:35:56.555775Z"
+  },
+  "84": {
+    "summary": "Page 84 discusses the management of hypertensive emergencies and urgency, emphasizing gradual blood pressure reduction to avoid organ damage. Specific conditions like aortic dissection, stroke, and eclampsia require tailored approaches with target BP levels and drug choices such as nicardipine, labetalol, and nitroglycerin. The text also highlights contraindications to thrombolysis in ischemic stroke and the importance of addressing resistant hypertension with combination therapies. Key drugs and their indications are outlined for various scenarios.",
+    "source_query": "Summarize page 84 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:50:03.294143Z"
+  },
+  "74": {
+    "summary": "Page 74 discusses heart failure as a clinicopathological syndrome where the heart cannot meet metabolic demands despite compensatory mechanisms. It highlights systolic and diastolic dysfunction, preload and afterload factors, and intrinsic/extrinsic causes like ischemic heart disease, infiltrative diseases, and toxic agents. Diagnostic tools include echocardiography and MUGA scans. Structural changes like concentric hypertrophy and dilatation are explained, alongside high-output failure scenarios and the role of sarcomere alignment in cardiac remodeling.",
+    "source_query": "Summarize page 74 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:36:37.357657Z"
+  },
+  "85": {
+    "summary": "Page 85 discusses aortic dissection, its causes, pathology, and management. Key points include systemic hypertension as a major risk factor, the role of cystic medial degeneration, and Stanford classifications (A and B). Diagnostic tools like CT angiography are emphasized, alongside treatment strategies such as blood pressure control with medications like labetalol or esmolol. Surgical interventions, including endovascular repair (EVAR) and graft placement, are highlighted for severe cases. Symptoms like chest pain radiating to the back and complications like organ ischemia are noted as critical diagnostic clues.",
+    "source_query": "Summarize page 85 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:50:43.988902Z"
+  },
+  "86": {
+    "summary": "Page 86 discusses key concepts in embryology and pediatrics, focusing on developmental processes and their implications for pediatric health. It highlights the stages of embryonic growth, critical periods for organ formation, and common congenital conditions. The text emphasizes the importance of understanding embryological foundations to diagnose and manage pediatric disorders effectively.",
+    "source_query": "Summarize page 86 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:51:26.729176Z"
+  },
+  "75": {
+    "summary": "Page 75 discusses the pathophysiology and clinical features of heart failure, distinguishing between left-sided and right-sided failure. Left-sided failure leads to pulmonary congestion, dyspnea, and systemic hypoxia, while right-sided failure results in systemic venous congestion, hepatomegaly, ascites, and peripheral edema. Systolic failure involves reduced contractility, whereas diastolic failure stems from impaired ventricular relaxation. Both types contribute to backward failure (fluid buildup) and forward failure (poor perfusion). Causes include valve regurgitation, stenosis, hypertension, and myocardial dysfunction.",
+    "source_query": "Summarize page 75 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:37:33.876214Z"
+  },
+  "76": {
+    "summary": "Page 76 discusses acute decompensated heart failure (ADHF) and cardiac cachexia, focusing on causes, mechanisms, and effects. ADHF results from conditions like myocardial infarction, valvular regurgitation, or pulmonary embolism, leading to systemic congestion and reduced cardiac output. Cardiac cachexia involves severe wasting due to malabsorption, anorexia, and metabolic changes. Key complications include pulmonary edema, ventricular wall rupture, and cardiogenic shock. Chronic heart failure can stem from pulmonary hypertension, ischemic heart disease, or alcohol-related damage, with backward and forward effects such as systemic congestion and fatigue.",
+    "source_query": "Summarize page 76 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:38:17.328529Z"
+  },
+  "87": {
+    "summary": "Page 87 outlines the embryological development of the heart, focusing on the transformation of the heart tube and associated structures. Key components include the truncus arteriosus forming the ascending aorta and pulmonary trunk, the bulbus cordis contributing to the outflow tracts of ventricles, and the sinus venosus forming parts of the atria. It also highlights the role of cardiac looping in establishing left-right asymmetry and the formation of major veins like the superior and inferior vena cava. Defects in this process can lead to conditions like dextrocardia.",
+    "source_query": "Summarize page 87 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:48:36.772970Z"
+  },
+  "88": {
+    "summary": "Page 88 discusses the embryological development of venous structures, focusing on the transformation of vitelline, umbilical, and cardinal veins into adult venous systems. Key points include the formation of the portal vein from vitelline veins, the regression of umbilical veins into ligaments, and the development of the superior vena cava from anterior cardinal veins. It also highlights the fate of sinus venosus horns and the role of venous anastomoses in shaping adult anatomy.",
+    "source_query": "Summarize page 88 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:49:13.375034Z"
+  },
+  "77": {
+    "summary": "Page 77 explains the compensatory mechanisms activated during cardiovascular stress, focusing on neurohumoral pathways like the RAAS (Renin-Angiotensin-Aldosterone System) and SNS (Sympathetic Nervous System). These mechanisms include vasoconstriction, sodium and water retention, and hormonal responses (e.g., aldosterone, ADH) to maintain blood pressure and cardiac output. It also highlights the role of natriuretic peptides (ANP, BNP) in counteracting these effects through vasodilation and promoting diuresis to reduce fluid overload.",
+    "source_query": "Summarize page 77 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:39:17.534762Z"
+  },
+  "89": {
+    "summary": "Page 89 discusses the embryological development of arterial structures, focusing on the transformation of pharyngeal arch arteries into adult vascular anatomy. Key points include the formation of the aortic arch, subclavian arteries, and ductus arteriosus. It also describes abnormalities such as double aortic arch and vascular rings, which can cause dysphagia and dyspnea due to esophageal compression. The text emphasizes the role of specific arches in forming major arteries and their clinical implications.",
+    "source_query": "Summarize page 89 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:49:57.007860Z"
+  },
+  "78": {
+    "summary": "The text discusses the progression of cardiac function from normal to heart failure, emphasizing ventricular remodeling and neurohormonal activation. Initially, compensatory mechanisms like sympathetic stimulation and RAAS activation maintain cardiac output, but prolonged stress leads to ventricular dilation, fibrosis, and reduced contractility. This decompensation results in heart failure. Therapeutic interventions, such as positive inotropic drugs (e.g., digitalis, dobutamine), can temporarily improve myocardial function by increasing contractility and shifting cardiac performance curves toward normalcy.",
+    "source_query": "Summarize page 78 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:40:20.078955Z"
+  },
+  "90": {
+    "summary": "Page 90 discusses the embryological development of the cardiac septa and associated anomalies. It explains the formation of the atrial and ventricular septa, including the roles of the septum primum, septum secundum, and endocardial cushions. Key congenital defects like ventricular septal defects (VSDs) and patent foramen ovale (PFO) are highlighted, along with their clinical implications, such as paradoxical embolism. The text also describes the formation of the aorticopulmonary septum and valve development from endocardial cushions.",
+    "source_query": "Summarize page 90 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:50:38.451022Z"
+  },
+  "79": {
+    "summary": "Page 79 discusses Acute Decompensated Heart Failure (ADHF), highlighting its clinical features such as edema, congestion, hepatomegaly, and dyspnea. It outlines diagnostic tools like BNP levels, chest X-rays, and echocardiography, and emphasizes treatment strategies including diuretics, vasodilators, and inotropes like dobutamine and milrinone. The text also differentiates between acute and chronic heart failure management, noting specific contraindications and therapeutic goals like optimizing perfusion and reducing congestion.",
+    "source_query": "Summarize page 79 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:41:21.545355Z"
+  },
+  "80": {
+    "summary": "Page 80 discusses the pharmacological management of chronic heart failure (CHF), focusing on drug classes like ACE inhibitors, beta-blockers, ARBs, MRAs, and vasodilators. It highlights mechanisms of action, such as reducing preload and afterload, improving contractility, and promoting diuresis. Digitalis is detailed for its inotropic effects and toxicity management, including antidotes like Digibind. The text also emphasizes dose adjustments and the importance of gradual titration over weeks to months for optimal outcomes.",
+    "source_query": "Summarize page 80 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:42:16.280341Z"
+  },
+  "91": {
+    "summary": "Page 91 discusses the transition from fetal to neonatal circulation, emphasizing the changes in oxygenation and blood flow pathways. Key structures like the foramen ovale, ductus arteriosus, and ductus venosus close or transform after birth, redirecting blood flow through the lungs and liver. The placenta, previously the primary oxygenator, is replaced by the lungs. Umbilical vessels regress, forming ligaments, while pulmonary vascular resistance decreases, allowing efficient oxygen exchange in the lungs.",
+    "source_query": "Summarize page 91 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:51:16.131767Z"
+  },
+  "81": {
+    "summary": "Page 81 outlines treatment protocols for heart failure (HF) across various stages, emphasizing drug therapies, devices, and lifestyle modifications. Key drugs include ACE inhibitors, ARBs, beta-blockers, and SGLT2 inhibitors, with specific recommendations based on ejection fraction (EF) and NYHA classification. Advanced treatments like CRT, ICD, and heart transplant are discussed for severe cases. HFpEF lacks proven treatments, while diuretics and MRA are used for symptom relief. Lifestyle changes like exercise and smoking cessation are also highlighted.",
+    "source_query": "Summarize page 81 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:43:13.193604Z"
+  },
+  "92": {
+    "summary": "Page 92 discusses congenital heart diseases (CHD), their prevalence, types, and associations. CHD affects 6–8 per 1,000 live births and is often polygenic or multifactorial. The most common acyanotic CHD is ventricular septal defect (VSD), while the most common cyanotic CHD is Tetralogy of Fallot (TOF). Genetic syndromes (e.g., Down syndrome, Turner syndrome) and teratogens (e.g., alcohol, lithium) are linked to specific CHD types. Key defects include atrial/ventricular septal defects, patent ductus arteriosus, and transposition of great arteries, among others.",
+    "source_query": "Summarize page 92 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:52:01.126055Z"
+  },
+  "93": {
+    "summary": "Page 93 discusses congenital heart defects (CHDs) with a focus on left-to-right (L→R) shunts, particularly ventricular septal defects (VSDs). It categorizes VSDs into types (e.g., perimembranous, muscular, and 'Swiss cheese') and highlights their clinical implications, such as spontaneous closure likelihood and associated risks like pulmonary venous congestion or mitral/aortic regurgitation. The text also mentions other CHDs like total anomalous pulmonary venous connection (TAPVC) and hypoplastic left heart syndrome (HLHS), emphasizing their symptoms, complications, and diagnostic murmurs.",
+    "source_query": "Summarize page 93 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:52:56.428927Z"
+  },
+  "82": {
+    "summary": "Page 82 discusses hypertension (HTN), emphasizing its classification, causes, and diagnostic methods. HTN is categorized into essential and secondary types, with secondary causes including renal issues like artery stenosis. Diagnostic tools include ambulatory blood pressure monitoring (ABPM) and home-based monitoring (HBPM). The text highlights nocturnal hypertension patterns, dipping status, and associated risks. It also mentions imaging techniques like angiography and Doppler ultrasound for identifying renal artery stenosis and end-organ damage.",
+    "source_query": "Summarize page 82 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:44:13.643689Z"
+  },
+  "94": {
+    "summary": "Page 94 discusses ventricular septal defect (VSD), highlighting its impact on cardiac anatomy and physiology. VSD causes left ventricular enlargement due to overload, leading to apex displacement and cardiomegaly. The cardiothoracic ratio is used to assess heart size, with a ratio above 0.55 indicating abnormal enlargement. Management includes medical interventions like diuretics and surgical options such as patch repair. Complications include shunt reversal and infections like Streptococcus viridans endocarditis, particularly in cases of right-to-left shunting.",
+    "source_query": "Summarize page 94 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:53:32.319229Z"
+  },
+  "83": {
+    "summary": "Page 83 discusses various endocrine and metabolic causes of hypertension, including primary and secondary hyperaldosteronism, Cushing's syndrome, pheochromocytoma, and thyroid dysfunction. It highlights complications like end-organ damage (e.g., retinopathy, renal issues) and vascular problems (e.g., aneurysms, aortic dissection). Management strategies include pharmacological interventions (e.g., mineralocorticoid receptor antagonists) and lifestyle modifications (e.g., exercise, dietary sodium reduction). Genetic syndromes like Liddle and Gordon syndromes are also mentioned, emphasizing their unique pathophysiology and treatment approaches.",
+    "source_query": "Summarize page 83 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:49:23.219705Z"
+  },
+  "95": {
+    "summary": "Page 95 discusses atrial septal defects (ASD), a congenital heart defect. It outlines types of ASDs, including ostium primum, ostium secundum, and sinus venosus, with ostium secundum being the most common. Clinical features include wide, fixed splitting of the second heart sound and murmurs. Associated syndromes include Down syndrome and fetal alcohol syndrome. Management depends on defect size, with larger ASDs treated like ventricular septal defects (VSDs). Small ASDs are often asymptomatic, while larger ones may cause right heart overload and symptoms over time.",
+    "source_query": "Summarize page 95 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:54:17.955118Z"
+  },
+  "96": {
+    "summary": "Page 96 discusses patent ductus arteriosus (PDA), focusing on its pathophysiology, clinical presentation, and management. PDA involves abnormal blood flow between the pulmonary artery and aorta, often seen in preterm neonates. Excess blood enters the left atrium, leading to complications like pneumonia. Management includes medical closure using NSAIDs like ibuprofen, preferred for its lower risk of necrotizing enterocolitis, or surgical interventions like ligation or coil embolization. Contraindications for NSAID use include thrombocytopenia, elevated serum creatinine, NEC, or active bleeding.",
+    "source_query": "Summarize page 96 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:54:59.210960Z"
+  },
+  "97": {
+    "summary": "Page 97 discusses congenital heart diseases and their radiological appearances, focusing on conditions with complete mixing of right and left blood flow. Key features include 'snowman' or 'figure of 8' appearance in obstructive TAPVC, ground-glass lung appearance in pulmonary congestion, and cyanosis in various syndromes. Specific disorders like Truncus Arteriosus and DiGeorge Syndrome are highlighted, along with contraindications for prostaglandin E infusion in infra-cardiac TAPVC due to increased pulmonary congestion.",
+    "source_query": "Summarize page 97 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:55:45.310657Z"
+  },
+  "98": {
+    "summary": "The text discusses congenital heart defects, focusing on transposition of the great arteries (TGA). TGA is incompatible with life unless there is mixing of blood via defects like ASD, VSD, or PDA. Temporary interventions include prostaglandin E1 to keep the ductus arteriosus open and balloon atrial septostomy (Rashkind procedure). Definitive treatment is the arterial switch operation (Jatene procedure). On chest X-ray, TGA shows an 'egg on a string' appearance due to the abnormal positioning of the great arteries.",
+    "source_query": "Summarize page 98 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:56:28.697499Z"
+  },
+  "99": {
+    "summary": "Page 99 discusses coarctation of the aorta (CoA), a congenital heart defect characterized by narrowing of the aortic arch. Key features include systemic hypertension, rib notching (due to collateral circulation), and complications like hypoplastic left heart syndrome. Management involves interventions such as balloon angioplasty and prostaglandin E (PGE) infusion to maintain ductal patency. Diagnostic imaging, such as X-rays, reveals inferior rib notching, known as 'Dock's Sign,' caused by dilated intercostal arteries compensating for restricted blood flow.",
+    "source_query": "Summarize page 99 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:57:10.636958Z"
+  },
+  "100": {
+    "summary": "Page 100 discusses congenital heart defects, focusing on tricuspid atresia and Ebstein's anomaly. Key features include cyanosis at birth, atrialization of the right ventricle, and a box-shaped heart visible on X-ray due to right atrial enlargement. Treatment involves staged surgical procedures like the Blalock-Taussig, Glenn, and Fontan shunts to improve pulmonary blood flow and reduce heart chamber overload. Medical management includes prostaglandin E (PGE) infusion to maintain ductus arteriosus patency.",
+    "source_query": "Summarize page 100 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:57:53.134209Z"
+  },
+  "101": {
+    "summary": "Page 101 discusses Tetralogy of Fallot (ToF), a congenital heart defect with four key components: pulmonary stenosis, ventricular septal defect (VSD), overriding aorta, and right ventricular hypertrophy. It explains the pathophysiology, including right-to-left shunting and cyanosis, and highlights clinical features like hypoxia, compensatory squatting, and cyanotic spells. Management strategies include oxygen, morphine, and knee-chest positioning to alleviate symptoms. Severity depends on the degree of right ventricular outflow obstruction and other factors like systemic hypoxia and polycythemia.",
+    "source_query": "Summarize page 101 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:58:28.016116Z"
+  },
+  "102": {
+    "summary": "Page 102 discusses the management and complications of Tetralogy of Fallot (ToF), a congenital heart defect. Key points include surgical interventions like Blalock-Taussig and Waterson's shunts to improve pulmonary blood flow, and corrective heart surgeries for severe cases. Clinical signs such as cyanosis severity, murmurs, and imaging findings like the 'boot-shaped heart' are highlighted. Investigations include ECG, echocardiography, and Doppler studies to assess the condition and guide treatment decisions.",
+    "source_query": "Summarize page 102 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:59:05.902018Z"
+  },
+  "103": {
+    "summary": "Page 103 discusses key principles of pharmacology, including drug mechanisms, pharmacokinetics, and pharmacodynamics. It emphasizes how drugs interact with receptors, the importance of absorption, distribution, metabolism, and excretion, and factors influencing therapeutic efficacy. The page also highlights common drug classifications and their clinical applications, providing foundational knowledge for understanding medication effects and optimizing treatment strategies.",
+    "source_query": "Summarize page 103 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:59:51.781646Z"
+  },
+  "105": {
+    "summary": "Page 105 discusses the integration of anatomy and radiology, emphasizing how imaging techniques like X-rays, CT scans, and MRIs are used to visualize anatomical structures. It highlights the importance of understanding normal anatomy to accurately interpret radiological images and diagnose abnormalities. The text also underscores the role of radiology in both clinical practice and medical education, bridging the gap between theoretical anatomy and practical application.",
+    "source_query": "Summarize page 105 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:03:05.821655Z"
+  },
+  "106": {
+    "summary": "Page 106 discusses the anatomy of the heart, emphasizing key external features and their clinical relevance. The left atrium (LA), positioned posteriorly, can enlarge due to conditions like mitral stenosis, potentially compressing the esophagus (causing dysphagia) or the left recurrent laryngeal nerve (leading to hoarseness, known as Ortner syndrome). The right ventricle (RV), the most anterior part, is prone to trauma. The heart's borders and surfaces are detailed, including the superior, inferior, and diaphragmatic surfaces, along with associated structures like the coronary sulcus and interventricular grooves.",
+    "source_query": "Summarize page 106 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:03:49.225158Z"
+  },
+  "107": {
+    "summary": "Page 107 describes the anatomical features and functions of the right atrium and right ventricle of the heart. It details structures such as the musculi pectinati, papillary muscles, chordae tendineae, and the moderator band, emphasizing their roles in blood flow regulation and valve function. The text also highlights the separation of inflow and outflow tracts, the role of the infundibulum in reducing turbulence, and key landmarks like the triangle of Koch and the limbus of the fossa ovalis.",
+    "source_query": "Summarize page 107 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:04:32.432571Z"
+  },
+  "108": {
+    "summary": "Page 108 discusses the blood supply of the heart, focusing on coronary artery dominance (right, left, or co-dominance) and the arterial origins from the aortic sinuses. It explains the roles of the right coronary artery (RCA) and left coronary artery (LCA) in supplying the heart's conduction system, interventricular septum, and ventricular walls. Key branches like the posterior interventricular artery (PIVA) and left anterior descending artery (LAD) are highlighted, along with their contributions to cardiac function and potential implications of occlusion.",
+    "source_query": "Summarize page 108 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:05:15.031186Z"
+  },
+  "109": {
+    "summary": "The coronary sinus is a venous sinus approximately 3 cm long, located in the posterior coronary sulcus. It is a remnant of the sinus venosus and opens into the smooth posterior wall of the right atrium, guarded by the Thebesian valve. The coronary sinus receives venous drainage from five main tributaries: the great cardiac vein, middle cardiac vein, small cardiac vein, posterior vein of the left ventricle, and oblique vein of the left atrium.",
+    "source_query": "Summarize page 109 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:05:56.954228Z"
+  },
+  "110": {
+    "summary": "Page 110 discusses key principles and practices in surgery, emphasizing preoperative preparation, intraoperative techniques, and postoperative care. It highlights the importance of aseptic techniques, patient monitoring, and teamwork in ensuring successful surgical outcomes. The text also addresses common complications and strategies to mitigate risks, underscoring the role of evidence-based practices in modern surgical procedures.",
+    "source_query": "Summarize page 110 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:06:45.695788Z"
+  },
+  "1": {
+    "summary": "The first page provides an overview of physiology, emphasizing the study of how biological systems function to sustain life. It explores the mechanisms behind cellular processes, organ systems, and their integration to maintain homeostasis. Physiology serves as a foundation for understanding health, disease, and medical interventions, highlighting the importance of dynamic interactions within the body to adapt to internal and external changes.",
+    "source_query": "Summarize page 1 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:09:45.820056Z"
+  },
+  "2": {
+    "summary": "The conduction system of the heart ensures synchronized contraction through specialized structures: the SA node (dominant pacemaker), AV node (gatekeeper with delay for ventricular filling), Bundle of His, left and right bundle branches, and Purkinje fibers (fastest conduction). Electrical impulses travel from the SA node to the atria, AV node, His bundle, bundle branches, and Purkinje fibers, coordinating depolarization and repolarization phases. Key ECG components include P wave (atrial depolarization), QRS complex (ventricular depolarization), and T wave (ventricular repolarization). Conduction velocity varies, with His-Purkinje being fastest and AV node slowest.",
+    "source_query": "Summarize page 2 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T17:53:05.920820Z"
+  },
+  "3": {
+    "summary": "Page 3 discusses the cardiac cycle, focusing on pressure-volume loops, valvular diseases, and key phases like systole and diastole. It highlights changes in ventricular function, end-diastolic volume (EDV), stroke volume (SV), and ejection fraction (EF). Specific conditions like mitral stenosis and regurgitation are detailed, emphasizing their impact on isovolumetric phases and blood flow dynamics. The Wiggers diagram is referenced to illustrate pressure and volume changes during the cardiac cycle, aiding in understanding valve function and heart sounds.",
+    "source_query": "Summarize page 3 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:12:39.192415Z"
+  },
+  "4": {
+    "summary": "Page 4 discusses factors influencing cardiac output and autoregulation of blood flow across various organs. It highlights unique mechanisms like pulmonary vasoconstriction during hypoxia, local vasodilatory metabolites in the brain and skeletal muscles, and sympathetic control in the skin. It also explains preload, afterload, venous return, and postural variations affecting blood pressure. Methods for measuring cardiac output, such as thermodilution, and the distribution of blood flow to organs are detailed, emphasizing the interplay between venous return, stroke volume, and contractility.",
+    "source_query": "Summarize page 4 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:14:02.298190Z"
+  },
+  "5": {
+    "summary": "Page 5 discusses Starling forces and their role in fluid movement across capillary membranes, emphasizing filtration and reabsorption processes. It explains factors contributing to edema, such as increased capillary pressure, permeability, and interstitial oncotic pressure. Hemodynamics are covered, including flow velocity, cross-sectional area, and resistance, with arterioles being key regulators of total peripheral resistance (TPR). Capillaries have the highest cross-sectional area and lowest flow velocity, while veins store most of the blood and regulate venous return.",
+    "source_query": "Summarize page 5 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:15:44.731361Z"
+  },
+  "6": {
+    "summary": "Page 6 discusses arterial blood pressure (BP), its regulation, and measurement techniques. BP is defined as the lateral pressure exerted by blood on vessel walls, with mean arterial pressure (MAP) calculated as DBP + 1/3 PP. Baroreceptors and chemoreceptors play key roles in BP regulation. Measurement inaccuracies can arise due to factors like cuff size or calcified vessels. Pulmonary capillary wedge pressure (PCWP) approximates left atrial pressure and is relevant in conditions like mitral stenosis. Laplace's law explains vessel tension, highlighting risks in dilated vessels such as aneurysms.",
+    "source_query": "Summarize page 6 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:17:07.156673Z"
+  },
+  "7": {
+    "summary": "Page 7 discusses the neural and chemical regulation of blood pressure (BP) and heart rate (HR), focusing on baroreceptors, chemoreceptors, and reflexes like the Bezold-Jarisch and Bainbridge reflexes. It highlights the role of vasoactive substances (e.g., urotensin, endothelin, natriuretic peptides) and the central nervous system (CNS) ischemic response in BP control. Peripheral and central chemoreceptors respond to changes in blood gases and pH, influencing BP and respiration, especially in conditions like COPD.",
+    "source_query": "Summarize page 7 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:18:05.424601Z"
+  },
+  "8": {
+    "summary": "Page 8 discusses symptomatology, focusing on the presentation and progression of symptoms related to a specific condition. It emphasizes the importance of recognizing early signs, which may be subtle, and highlights how symptoms evolve over time. The text also explores the relationship between symptom severity and disease progression, providing insights into diagnostic challenges and the need for timely intervention to improve outcomes.",
+    "source_query": "Summarize page 8 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:19:01.934879Z"
+  },
+  "9": {
+    "summary": "Page 9 discusses the evaluation and differentiation of breathlessness, focusing on cardiac and respiratory causes. It highlights angina as a critical concern, detailing its symptoms, diagnostic criteria, and mechanisms. Key diagnostic tools include clinical examination, auscultation, and biomarkers like BNP for heart failure. The text emphasizes the importance of distinguishing angina from other conditions based on pain characteristics, associated symptoms, and response to treatments like sublingual nitrates. It also outlines systemic examinations and specific tests for coronary artery disease and heart failure management.",
+    "source_query": "Summarize page 9 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:19:53.915455Z"
+  },
+  "10": {
+    "summary": "Page 10 discusses vasospastic or variant angina caused by coronary vasospasm, often triggered by stress, smoking, or recreational drugs like cocaine. It highlights associated conditions such as Raynaud's phenomenon and outlines physiological causes of palpitations, including exercise, pregnancy, and fever. Additionally, the text covers edema classification, its causes (cardiac, hepatic, renal), and treatment approaches like vasodilators and calcium channel blockers. It emphasizes the importance of identifying underlying conditions and associated symptoms like breathlessness and jaundice.",
+    "source_query": "Summarize page 10 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:20:54.624296Z"
+  },
+  "11": {
+    "summary": "Page 11 outlines a systematic approach to differentiating syncope from seizures, emphasizing clinical examination, ECG, and echocardiography. Key diagnostic tools include auscultation, pulse assessment, and imaging techniques like colored Doppler. It highlights structural and functional causes such as arrhythmias, vascular issues, and congenital defects. The text also discusses symptoms like transient loss of consciousness, prodromes, and post-episode signs, aiding classification and diagnosis of underlying conditions like Stokes-Adams syndrome or cardiomyopathies.",
+    "source_query": "Summarize page 11 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:21:58.852003Z"
+  },
+  "12": {
+    "summary": "Page 12 focuses on the examination process, emphasizing systematic approaches to patient evaluation. It highlights the importance of observation, palpation, and auscultation in diagnosing conditions. The text stresses the need for thorough documentation and correlating findings with patient history to ensure accurate assessments. Key techniques and tools used during physical examinations are also discussed, providing a foundation for clinical decision-making and treatment planning.",
+    "source_query": "Summarize page 12 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:23:10.488614Z"
+  },
+  "13": {
+    "summary": "Page 13 discusses the arterial pulse and its examination, focusing on central and peripheral pulse sites like carotid and radial arteries. It explores pulse irregularities, including bradycardia and tachycardia, their causes (e.g., physiological, pathological, or drug-induced), and associated conditions like sinus arrhythmia and atrial fibrillation. The text also highlights factors influencing pulse rate, such as body temperature, vagal stimulation, and thyroid dysfunction, emphasizing diagnostic relevance in cardiovascular and systemic diseases.",
+    "source_query": "Summarize page 13 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:25:05.571591Z"
+  },
+  "14": {
+    "summary": "Page 14 discusses pulse pressure (PP), its normal range (30–60 mmHg), and its significance in assessing fluid states and cardiovascular conditions. It highlights pulse characteristics, such as symmetry and elasticity, and their diagnostic implications. Abnormal pulses may indicate conditions like arteriosclerosis or shock. The text also explores pulse delays (e.g., radio-femoral delay) and systemic factors like vasoconstriction, vasodilation, and cardiac output (CO). Specific examples include mitral regurgitation and patent ductus arteriosus (PDA). Peripheral pulse assessments are emphasized for diagnosing circulatory issues.",
+    "source_query": "Summarize page 14 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:25:58.209543Z"
+  },
+  "15": {
+    "summary": "Page 15 discusses the characteristics of arterial pulse waveforms, focusing on dicrotic and tidal waves, and their clinical implications. It explains how these waves are measured during systole and diastole, their relationship to cardiac output, and abnormalities like anacrotic pulse caused by aortic stenosis. Key terms include pulsus bisferiens (two systolic peaks) and parvus et tardus (delayed and weak pulse), which are linked to specific cardiac conditions.",
+    "source_query": "Summarize page 15 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:26:51.354367Z"
+  },
+  "16": {
+    "summary": "Page 16 discusses abnormal pulse patterns, focusing on pulsus alternans and pulsus paradoxus. Pulsus alternans involves regular alternation in pulse amplitude due to left ventricular systolic dysfunction. Pulsus paradoxus is characterized by a significant drop in systolic blood pressure during inspiration, linked to conditions like cardiac tamponade, pulmonary embolism, or restrictive pericarditis. Mechanisms include impaired ventricular filling, septal displacement, and reduced cardiac output during deep inspiration. Non-cardiovascular causes such as obesity and acidosis are also mentioned.",
+    "source_query": "Summarize page 16 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:27:45.625776Z"
+  },
+  "17": {
+    "summary": "Page 17 discusses the mechanisms and measurements of right atrial (RA) pressure, focusing on jugular venous pulse (JVP) assessment. The internal jugular vein (IJV) is preferred over the external jugular vein (EJV due to its direct alignment with the RA and lack of valves. Key findings include RA pressure changes during systole and diastole, the role of atrial contraction, and abnormalities like 'cannon a-waves' seen in conditions such as tricuspid stenosis or atrial fibrillation. Proper measurement techniques and anatomical considerations are emphasized.",
+    "source_query": "Summarize page 17 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:28:48.702728Z"
+  },
+  "18": {
+    "summary": "Page 18 discusses abnormalities in right atrial (RA) pressure dynamics, focusing on x- and y-descent patterns in jugular venous pulse (JVP). It highlights conditions like tamponade, constrictive pericarditis, and restrictive cardiomyopathy, which alter RA compliance and venous filling. Key signs include Kussmaul's sign, abnormal RA relaxation, and changes in JVP waves. Clinical implications include diagnosing RA dysfunction, thrombus presence, or obstructive conditions affecting venous return and cardiac output.",
+    "source_query": "Summarize page 18 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:29:41.647714Z"
+  },
+  "19": {
+    "summary": "Page 19 discusses various conditions affecting the apex beat of the heart, including its location, intensity, and palpability under different circumstances. It covers hyperdynamic apex beats due to high cardiac output states, sustained apex beats in aortic stenosis, diffuse apex beats in dilated cardiomyopathy, and double apex beats post-myocardial infarction. The text also mentions specific causes like hypertrophy, necrosis, and aneurysm, emphasizing diagnostic implications for cardiac health evaluation.",
+    "source_query": "Summarize page 19 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:30:35.011577Z"
+  },
+  "20": {
+    "summary": "Page 20 discusses heart sounds, their production, and auscultation sites for different valves. It explains how valve closures generate sounds and highlights key auscultation areas: pulmonary, aortic, mitral, and tricuspid valves. Murmurs are categorized as systolic or diastolic, with examples like aortic stenosis and mitral regurgitation. Factors influencing sound include valve conditions, blood flow, and anatomical variations. Timing within the cardiac cycle and tools like the diaphragm of a stethoscope are emphasized for accurate diagnosis.",
+    "source_query": "Summarize page 20 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:31:28.245468Z"
+  },
+  "21": {
+    "summary": "Page 21 discusses the mechanisms and variations in heart sound splitting, focusing on the timing differences between the closure of the aortic (A2) and pulmonary (P2) valves. It explains physiological and pathological causes of wide, fixed, and paradoxical splits, including conditions like bundle branch blocks, systemic hypertension, and atrial septal defects (ASD). The text also highlights the impact of respiration and electrical conduction abnormalities on heart sound intervals, emphasizing diagnostic significance in auscultation.",
+    "source_query": "Summarize page 21 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:32:24.664834Z"
+  },
+  "22": {
+    "summary": "Page 22 discusses abnormalities in heart valve intensity and pressure dynamics, focusing on systemic and pulmonary hypertension. It explains how leaflet movement affects sound generation, such as single sounds in cases of severe aortic stenosis or pulmonary valve issues. Additionally, congenital heart diseases like Tetralogy of Fallot, Tricuspid Atresia, and Eisenmenger syndrome are briefly mentioned as related conditions.",
+    "source_query": "Summarize page 22 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:33:16.277175Z"
+  },
+  "23": {
+    "summary": "Page 23 discusses abnormal heart sounds, particularly systolic sounds caused by conditions like mitral valve prolapse, aortic stenosis, and pulmonary stenosis. These sounds, including ejection clicks, are high-pitched and occur due to sudden tension or vibration in heart structures. Ejection clicks are linked to high pressure in early systole and are heard just before valve opening. Conditions like aortic or pulmonary artery dilation and calcification of valve leaflets can also contribute to these sounds.",
+    "source_query": "Summarize page 23 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:34:13.604998Z"
+  },
+  "24": {
+    "summary": "Page 24 discusses the characteristics and causes of systolic murmurs, focusing on their timing, types, and associated conditions. Systolic murmurs can occur during mid-systole or late systole, with turbulence caused by pressure gradients or structural defects like stenosis or regurgitation. Key concepts include crescendo-decrescendo patterns, functional stenosis, and conditions such as ventricular septal defects (VSD) and pulmonary hypertension, which influence murmur dynamics and atrial dilation.",
+    "source_query": "Summarize page 24 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:35:07.749590Z"
+  },
+  "25": {
+    "summary": "Page 25 discusses diastolic murmurs, continuous murmurs, and their causes, including abnormal blood flow between arteries and veins, valvular issues, and vascular abnormalities. Specific murmurs like Graham Steel murmur and mid-diastolic murmurs are highlighted, along with their associated conditions such as severe stenosis, aortic regurgitation, and anatomical defects. The text also mentions functional murmurs and their physiological contexts, such as pregnancy or anemia, and the role of turbulence in generating these sounds.",
+    "source_query": "Summarize page 25 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:36:01.022315Z"
+  },
+  "26": {
+    "summary": "Page 26 discusses the relationship between heart murmurs, blood flow, and pressure gradients across chambers. It highlights how respiration phases, maneuvers like squatting or standing, and vascular resistance influence murmurs. Right-sided murmurs are affected by inspiration, while left-sided murmurs change with expiration. Specific maneuvers, such as sustained hand grip or sudden standing, alter cardiac dynamics, impacting murmur intensity and direction. The text emphasizes the importance of understanding chamber pressures and flow changes for diagnosing murmurs.",
+    "source_query": "Summarize page 26 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:36:53.580696Z"
+  },
+  "27": {
+    "summary": "Page 27 discusses the investigative methods used in diagnosing medical conditions, emphasizing the importance of selecting appropriate diagnostic tools based on clinical presentation. It outlines various techniques, including imaging, laboratory tests, and physical examinations, to ensure accurate and efficient identification of underlying issues. The section highlights the role of evidence-based approaches in tailoring investigations to individual patient needs, minimizing unnecessary procedures while optimizing diagnostic accuracy.",
+    "source_query": "Summarize page 27 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:37:43.234419Z"
+  },
+  "28": {
+    "summary": "Page 28 discusses ECG interpretation, focusing on heart rate calculation and electrophysiological principles. Heart rate (HR) is determined by counting QRS complexes over a specific time frame, with methods like dividing 1500 by the RR interval in millimeters or multiplying QRS complexes in 6 seconds by 10. The text also explains depolarization and repolarization processes, electrode placement, and vector detection. Standard ECG paper speed is 25mm/sec, and the height and width of deflections correspond to electrical activity in the heart.",
+    "source_query": "Summarize page 28 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:38:34.694814Z"
+  },
+  "29": {
+    "summary": "Page 29 discusses the relationship between ECG leads and coronary artery territories, emphasizing the role of limb and chest leads in detecting cardiac vectors and surface potentials. It explains how specific leads correspond to anatomical regions of the heart, such as the anterior, lateral, and inferior walls, and highlights the importance of the left anterior descending artery (LAD) and right coronary artery (RCA) in ECG interpretation. The text also mentions Einthoven's triangle and augmented leads for comprehensive cardiac assessment.",
+    "source_query": "Summarize page 29 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:39:27.878747Z"
+  },
+  "30": {
+    "summary": "Page 30 discusses electrocardiographic (ECG) findings related to cardiac abnormalities, including cor pulmonale due to COPD, atrial enlargement, and conduction anomalies. Key points include the interpretation of P-wave and PR interval abnormalities, junctional rhythms, and conditions like Ebstein anomaly and mitral valve lesions. It emphasizes diagnostic criteria such as P-wave height, PR interval duration, and ECG waveform patterns to identify specific cardiac pathologies.",
+    "source_query": "Summarize page 30 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:40:19.696980Z"
+  },
+  "31": {
+    "summary": "Page 31 discusses various cardiac conduction abnormalities, including right and left bundle branch blocks (RBBB and LBBB), their depolarization patterns, and associated conditions like pulmonary embolism, pulmonary stenosis, and aortic stenosis. It explains the sequence of depolarization, criteria for diagnosing these abnormalities (e.g., QRS width, axis deviation), and the role of ventricular depolarization in identifying specific heart conditions. Key diagnostic markers include R-wave amplitude and QRS morphology in specific leads.",
+    "source_query": "Summarize page 31 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:41:15.283065Z"
+  },
+  "32": {
+    "summary": "Page 32 discusses various abnormalities in the ST segment of an ECG, including elevation and depression, their causes, and associated conditions. Key topics include ischemic and non-ischemic causes such as acute myocardial infarction, pericarditis, hypokalemia, and Brugada syndrome. It also highlights specific patterns like Osborn waves, Epsilon waves, and smiling face ST elevation, emphasizing diagnostic significance in cardiac and non-cardiac contexts.",
+    "source_query": "Summarize page 32 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:42:10.903170Z"
+  },
+  "33": {
+    "summary": "Page 33 discusses abnormalities in cardiac repolarization and depolarization patterns, focusing on T-wave changes and their clinical implications. It highlights conditions like left anterior descending (LAD) artery block, unstable angina, and hypertrophic cardiomyopathy (HOCM), emphasizing T-wave inversion, ST depression, and prolonged QT intervals. These abnormalities are linked to arrhythmia susceptibility and diagnostic markers in ECG readings. Drug effects, such as digitalis, and congenital conditions are also noted as contributors to these changes.",
+    "source_query": "Summarize page 33 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:43:09.014020Z"
+  },
+  "34": {
+    "summary": "Page 34 discusses bradyarrhythmias, focusing on heart rate abnormalities caused by conduction blocks at the sinoatrial (SAN) or atrioventricular (AVN) nodes. It explains first-degree, second-degree (Mobitz Type I and II), and third-degree AV blocks, detailing their causes, descriptions, and effects on heart rhythm. Key concepts include PR interval prolongation, Wenckebach phenomenon, and the role of pacemaker cells in maintaining rhythm. Causes include SAN dysfunction, ischemia, or drug effects like digoxin toxicity.",
+    "source_query": "Summarize page 34 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:43:55.132235Z"
+  },
+  "35": {
+    "summary": "Page 35 discusses Mobitz Type II and third-degree heart block. Mobitz Type II is characterized by a fixed PR interval and a consistent conduction ratio, where some P-waves fail to produce QRS complexes. Third-degree heart block involves complete conduction failure, with independent atrial (P-P interval) and ventricular (R-R interval) rhythms. This results in bradycardia (<40 bpm) and hemodynamic instability, often requiring pacemaker intervention for treatment.",
+    "source_query": "Summarize page 35 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:44:50.161233Z"
+  },
+  "36": {
+    "summary": "Page 36 discusses various atrial arrhythmias, including atrial tachycardia, atrial flutter, and atrial fibrillation. It explains their origins, mechanisms, and ECG characteristics, such as abnormal P-wave morphology, irregular R-R intervals, and variable atrial depolarization rates. Causes include hypoxia, abnormal SAN automaticity, and re-entry loops. Treatment focuses on addressing the underlying cause, with anticoagulation indicated for atrial fibrillation to prevent complications like stroke.",
+    "source_query": "Summarize page 36 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:46:10.770018Z"
+  },
+  "37": {
+    "summary": "Page 37 discusses torsades de pointes, a life-threatening polymorphic ventricular tachycardia characterized by sinusoidal waveforms and shifting QRS morphologies on ECG. It is often caused by prolonged QT intervals due to drugs, electrolyte imbalances, or congenital abnormalities. Treatment includes magnesium sulfate and defibrillation for unstable cases. Drug classes associated with QT prolongation include antiarrhythmics, antibiotics, antipsychotics, antidepressants, antiemetics, and antifungals. Immediate intervention is critical for unstable patients to prevent ventricular fibrillation and fatal outcomes.",
+    "source_query": "Summarize page 37 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:49:09.575173Z"
+  },
+  "38": {
+    "summary": "Page 38 discusses echocardiography (ECHO) as a diagnostic tool for assessing cardiac function and structural abnormalities. It highlights the use of color Doppler imaging to evaluate parameters such as ventricular systolic function, valvular defects, chamber size, and septal abnormalities. Techniques like transthoracic echocardiography (TTE) and transesophageal echocardiography (TEE) are emphasized, with TEE being preferred for detailed evaluation of invasive valvular disorders due to its superior resolution. The page also mentions specific measurements like ejection fraction (EF) and diastolic function for comprehensive cardiac assessment.",
+    "source_query": "Summarize page 38 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:50:29.749693Z"
+  },
+  "39": {
+    "summary": "Page 39 outlines various cardiovascular diseases and conditions that can lead to heart failure (HF). These include arrhythmias, congenital heart defects, hypertension (HTN), valvular defects, ischemic heart disease (IHD), cardiomyopathies, and pericardial disorders. The text emphasizes the structural and functional issues within the vascular system that contribute to these conditions.",
+    "source_query": "Summarize page 39 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:54:10.701934Z"
+  },
+  "40": {
+    "summary": "The pericardium, a double-layered structure surrounding the heart, plays a critical role in cardiac function. It consists of fibrous and serous layers, with the serous layer further divided into parietal and visceral components. During inspiration, the pericardium transmits changes in intrathoracic pressure to the heart chambers, facilitating right ventricular filling while minimally affecting the left ventricle. Key anatomical features include the transverse and oblique sinuses, which accommodate venous return and allow for cardiac expansion. Inspiratory changes in pressure create gradients that influence cardiac dynamics and stroke volume maintenance.",
+    "source_query": "Summarize page 40 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:57:41.435119Z"
+  },
+  "41": {
+    "summary": "Page 41 discusses acute pericarditis, its causes, diagnostic criteria, and treatment. Acute pericarditis can result from infections (viral, bacterial, fungal), autoimmune conditions, or post-myocardial infarction reactions. Symptoms include retrosternal chest pain, pericardial rub, and effusion. Diagnosis relies on clinical findings, ECG changes, and echocardiography. Treatment includes NSAIDs like aspirin and colchicine to manage inflammation and prevent recurrence. Complications such as tamponade or Dressler's syndrome are highlighted, with specific diagnostic and therapeutic approaches outlined.",
+    "source_query": "Summarize page 41 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:01:40.913763Z"
+  },
+  "42": {
+    "summary": "Page 42 discusses complications related to pericardial conditions, including cardiac tamponade and constrictive pericarditis. It highlights key features such as attenuated Y-descent, pericardial knock, diastolic filling abnormalities, and diagnostic tools like echocardiography and ECG. Etiologies include idiopathic, post-viral, neoplastic, and tuberculosis causes. Clinical signs include pulsus paradoxus, Beck's triad, and ascites. Management involves pericardiocentesis and surgical intervention, with prognosis varying based on underlying conditions and severity of heart failure.",
+    "source_query": "Summarize page 42 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:05:18.557403Z"
+  },
+  "43": {
+    "summary": "Page 43 discusses three primary types of cardiomyopathy: dilated, hypertrophic, and restrictive. Dilated cardiomyopathy is the most common and often familial, leading to systolic dysfunction and heart failure. Hypertrophic cardiomyopathy involves diastolic dysfunction and is associated with a risk of sudden cardiac death. Restrictive cardiomyopathy results from ventricular infiltration and impaired compliance. Diagnosis often relies on echocardiography, and treatment varies from supportive measures to heart transplantation in severe cases.",
+    "source_query": "Summarize page 43 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:06:48.191944Z"
+  },
+  "44": {
+    "summary": "Page 44 discusses dilated cardiomyopathy (DCM), a condition characterized by ventricular dilation and impaired systolic function, often leading to heart failure. Causes include viral infections (e.g., Coxsackie virus), autoimmune conditions, toxins (e.g., alcohol, chemotherapy drugs), and genetic mutations. Symptoms include pulmonary congestion, systemic venous congestion, and reduced cardiac output. Diagnosis involves imaging (e.g., echocardiography showing reduced ejection fraction) and histological findings like hypertrophied myocytes and fibrosis. Treatment focuses on managing heart failure and addressing underlying causes.",
+    "source_query": "Summarize page 44 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:08:19.627875Z"
+  },
+  "45": {
+    "summary": "Page 45 discusses restrictive cardiomyopathy (RCMP), focusing on its pathogenesis, etiology, symptoms, diagnostic features, and treatment options. RCMP results from myocardial infiltration or fibrosis, leading to reduced compliance and diastolic dysfunction. Causes include amyloidosis, radiation exposure, and genetic mutations like transthyretin amyloidosis. Symptoms include dyspnea, ascites, macroglossia, and raccoon eyes. Diagnostic tools include ECG, echocardiography, and genetic testing. Treatments range from addressing underlying causes to medications like tafamidis and transplant options for severe cases.",
+    "source_query": "Summarize page 45 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:09:54.795395Z"
+  },
+  "46": {
+    "summary": "Hypertrophic cardiomyopathy (HCM) is primarily caused by genetic mutations in sarcomere protein genes, such as beta-myosin heavy chain and myosin-binding protein C. It is characterized by asymmetric septal hypertrophy, left ventricular outflow obstruction, and diastolic dysfunction. Symptoms include dyspnea, syncope, and angina, with a risk of sudden cardiac death. Diagnosis involves ECG and echocardiography, while treatment includes beta-blockers, calcium channel blockers, and in severe cases, ICD implantation or surgery. Certain drugs like digoxin and nitrates are contraindicated due to their effects on preload and obstruction severity.",
+    "source_query": "Summarize page 46 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:11:43.640126Z"
+  },
+  "47": {
+    "summary": "Page 47 discusses differential diagnoses for acute coronary syndromes, focusing on Takotsubo cardiomyopathy (stress-induced cardiomyopathy). It highlights its mimicry of other conditions like hypertrophic cardiomyopathy and ischemia, emphasizing unique features such as apical ballooning seen on imaging. Risk factors include emotional stress, post-menopausal status, and genetic predispositions. Diagnostic tools include ECG (notable for ST segment depression and T-wave inversion), echocardiography, and angiography. Management involves reassurance, beta-blockers, and addressing underlying stressors, with a generally fair long-term prognosis despite acute mortality risks.",
+    "source_query": "Summarize page 47 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:13:18.828664Z"
+  },
+  "48": {
+    "summary": "Page 48 discusses acute rheumatic fever (ARF), an immune complex-mediated disease often triggered by Group A Streptococcus infections in school-aged children. Key features include migratory polyarthritis, carditis (pancarditis), and subcutaneous nodules. Molecular mimicry between streptococcal antigens and human tissues leads to autoimmune damage, particularly affecting heart valves. Diagnosis relies on clinical criteria, and treatment includes anti-inflammatory drugs like aspirin or naproxen. Late complications may involve chronic valve damage. Histological findings include Aschoff bodies and fibrinoid changes in cardiac tissues.",
+    "source_query": "Summarize page 48 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:12:17.032129Z"
+  },
+  "49": {
+    "summary": "Page 49 outlines the diagnostic criteria, management, and prophylaxis for rheumatic fever (RF). It details minor criteria like fever, elevated ESR/CRP, and streptococcal infection markers. Management includes benzathine penicillin or erythromycin for pharyngitis and long-term prophylaxis based on patient history and severity of carditis. Prophylaxis duration varies from 5 years to lifelong, depending on the presence of carditis and valvular disease. Diagnosis requires specific combinations of major and minor criteria, with exceptions for conditions like Sydenham chorea.",
+    "source_query": "Summarize page 49 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:13:25.756925Z"
+  },
+  "50": {
+    "summary": "Page 50 discusses infective endocarditis, emphasizing its clinical criteria, pathogenesis, and common causative organisms. It outlines Duke's criteria for diagnosis, including major and minor factors such as persistent bacteremia, embolic events, and immune phenomena. Key pathogens include Staphylococcus aureus, Streptococcus viridans, and HACEK organisms. Risk factors include IV drug use, prosthetic valves, and congenital heart defects. Treatment involves prolonged antibiotic therapy tailored to the causative organism, with prophylaxis recommended for high-risk patients undergoing invasive procedures.",
+    "source_query": "Summarize page 50 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:14:35.479265Z"
+  },
+  "51": {
+    "summary": "Page 51 discusses structural and functional aspects of heart valves, focusing on the aortic and mitral valves. It highlights the anatomy, including leaflets, annulus, chordae tendineae, and papillary muscles, as well as risks like stenosis, regurgitation, and failure. Specific details include the bicuspid and quadricuspid aortic valve abnormalities and the dual blood supply of anterolateral papillary muscles versus the single supply of posteromedial ones, which can rupture and cause acute mitral regurgitation.",
+    "source_query": "Summarize page 51 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:15:43.473757Z"
+  },
+  "52": {
+    "summary": "Page 52 discusses aortic stenosis (AS), focusing on its classification, symptoms, and diagnostic criteria. AS is categorized into mild, severe, and very severe based on left ventricular hypertrophy (LVH), transvalvular gradient, and aortic velocity. Symptoms include exertional syncope, angina, and dyspnea, with poor prognosis in advanced stages. Diagnostic tools include echocardiography and stress tests. Management options range from valve replacement to less invasive procedures, depending on severity and patient condition.",
+    "source_query": "Summarize page 52 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:16:42.050108Z"
+  },
+  "53": {
+    "summary": "Page 53 discusses the clinical features, pathophysiology, and diagnostic signs of aortic regurgitation (AR). Key symptoms include a decrescendo early diastolic murmur, wide pulse pressure, and signs like Corrigan’s pulse, Quincke’s sign, and Becker’s sign. Severe AR leads to left ventricular overload, hypertrophy, and dilation. Diagnosis involves echocardiography and ECG, while management ranges from medical therapy (vasodilators) to surgical intervention for severe cases. AR can result from congenital defects, infections, or autoimmune conditions affecting the aortic valve or root.",
+    "source_query": "Summarize page 53 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:17:38.680308Z"
+  },
+  "54": {
+    "summary": "Page 54 discusses mitral stenosis, a condition characterized by narrowing of the mitral valve, often due to rheumatic heart disease (RHD). Key features include valve thickening, reduced valve area, and symptoms like dyspnea, pulmonary hypertension, and atrial fibrillation. Severe cases may lead to complications such as left atrial thrombus or pulmonary embolism. Diagnosis involves auscultation for murmurs and imaging for valve assessment. Management includes anticoagulation for atrial fibrillation and addressing pulmonary congestion.",
+    "source_query": "Summarize page 54 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:18:36.841199Z"
+  },
+  "55": {
+    "summary": "Page 55 discusses diagnostic and management approaches for mitral stenosis. Key diagnostic tools include echocardiography (TTE/TEE) and chest X-ray findings such as left atrial enlargement and Kerley B lines. Management options range from medical therapy (e.g., diuretics, beta-blockers) to surgical interventions like balloon mitral valvotomy (BMV), closed mitral valvotomy (CMV), open mitral valvotomy (OMV), and mitral valve replacement (MVR). Indications for MVR include severely calcified valves or thrombus presence despite anticoagulation therapy.",
+    "source_query": "Summarize page 55 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:19:36.950989Z"
+  },
+  "56": {
+    "summary": "Mitral regurgitation (MR) occurs when the mitral valve fails to close properly, causing blood to flow backward into the left atrium during systole. Acute MR leads to elevated left atrial pressure and pulmonary edema due to insufficient time for atrial adaptation. Chronic MR allows atrial remodeling, reducing pressure elevation but causing progressive dysfunction. Severe MR is characterized by symptoms like dyspnea and palpitations, and treatment may include interventions like MitraClip to restore valve function.",
+    "source_query": "Summarize page 56 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:20:39.213260Z"
+  },
+  "57": {
+    "summary": "Mitral valve prolapse (MVP) is caused by collagen deficiency, leading to structural changes in the mitral valve. Symptoms include chest pain, palpitations, and murmurs, often detected during late systole. Diagnosis involves echocardiography, showing valve prolapse over 2 mm. Treatment ranges from reassurance and beta-blockers for mild cases to surgical repair for severe mitral regurgitation (MR), especially when left ventricular function declines or symptoms worsen.",
+    "source_query": "Summarize page 57 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:21:44.030414Z"
+  },
+  "58": {
+    "summary": "Page 58 discusses right-sided heart valve diseases, focusing on tricuspid and pulmonary valve conditions. It covers tricuspid stenosis and regurgitation, detailing their causes, symptoms, and diagnostic signs like murmurs and Carvallo's sign. Pulmonary valve disorders, including stenosis and regurgitation, are also explained, with emphasis on their etiology, such as congenital defects and carcinoid syndrome. Treatments include valve repair, balloon valvotomy, and addressing underlying causes.",
+    "source_query": "Summarize page 58 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:22:46.803306Z"
+  },
+  "59": {
+    "summary": "Page 59 discusses coronary artery disease (CAD), focusing on coronary circulation, arterial supply, and associated myocardial infarction (MI) patterns. Key arteries include the right coronary artery (RCA), left coronary artery (LCA), and their branches. RCA supplies the sinoatrial (SA) and atrioventricular (AV) nodes, influencing arrhythmias and heart blocks during infarctions. The left anterior descending artery (LAD) is linked to anterior wall infarctions and is termed the 'widowmaker.' ECG findings help localize infarct sites based on affected arteries and myocardial regions.",
+    "source_query": "Summarize page 59 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:23:48.136119Z"
+  },
+  "60": {
+    "summary": "Page 60 discusses coronary blood flow dynamics, emphasizing its regulation during the cardiac cycle. Most coronary blood flow occurs during diastole due to compression of coronary arteries during systole. Exercise and tachycardia reduce diastolic time, increasing oxygen demand. Adenosine plays a key role in vasodilation, enhancing coronary blood flow to meet increased demands. Atherosclerosis, a common condition affecting coronary arteries, is highlighted, with modifiable and non-modifiable risk factors, progression stages, and complications such as ischemia and infarcts explained in detail.",
+    "source_query": "Summarize page 60 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:24:46.505192Z"
+  },
+  "61": {
+    "summary": "Page 61 discusses the pathophysiology of atherosclerosis, focusing on plaque formation, rupture, and associated risks. It explains the role of modifiable and non-modifiable risk factors, such as smoking, dyslipidemia, and age, in plaque instability. Key processes include intraplaque hemorrhage, neovascularization, and endothelial dysfunction, which contribute to thrombus formation and potential coronary artery blockage. The text also highlights the importance of statins in stabilizing plaques and reducing inflammation, thereby lowering cardiovascular risk.",
+    "source_query": "Summarize page 61 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:25:49.480794Z"
+  },
+  "62": {
+    "summary": "Page 62 discusses various causes and mechanisms of coronary artery ischemia, including coronary ostial stenosis, aortic dissection, vasculitis, thromboembolism, and isolated hypoxemia. It highlights how factors like systemic thromboembolism, paradoxical embolism, and endothelial injury can impair coronary perfusion. Specific syndromes, such as coronary slow flow phenomenon and cardiac syndrome X, are described, along with their clinical presentations and prognoses. The text emphasizes the role of vascular resistance, subendocardial perfusion, and abnormal responses to vasodilators in ischemia development.",
+    "source_query": "Summarize page 62 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:26:48.467142Z"
+  },
+  "63": {
+    "summary": "Page 63 discusses types of angina, focusing on stable and unstable angina, their causes, characteristics, and clinical features. Stable angina is linked to exertion and relieved by rest or nitrates, while unstable angina occurs unpredictably, often at rest, and may signal severe ischemia or myocardial infarction. Key diagnostic markers include ECG changes like ST-segment elevation or depression. Treatments include nitrates, calcium channel blockers, and beta-blockers, though some may have contraindications or specific effects like coronary steal phenomenon.",
+    "source_query": "Summarize page 63 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:27:44.688469Z"
+  },
+  "64": {
+    "summary": "Page 64 discusses the diagnostic workup for chronic stable angina, focusing on stress testing methods such as treadmill exercise tests and pharmacological stress tests. It highlights the criteria for positive test results, including ST-segment changes, systolic blood pressure drops, and perfusion defects. Imaging techniques like myocardial perfusion scans (using Thallium-201 or Technetium-99) and cardiac MRI are used to detect ischemia. Vasodilators like adenosine enhance blood flow differences, aiding in identifying stenosed coronary arteries during imaging studies.",
+    "source_query": "Summarize page 64 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:28:49.920333Z"
+  },
+  "65": {
+    "summary": "Page 65 discusses the diagnostic and management strategies for stable angina, focusing on coronary angiograms, risk assessment tools (e.g., TIMI and GRACE scores), and medical management options. It highlights the importance of identifying significant coronary artery disease (CAD) through invasive and non-invasive methods, optimizing medical therapy (e.g., beta-blockers, statins, nitrates), and considering interventions like drug-eluting stents or coronary artery bypass grafting (CABG) for severe cases. The page also emphasizes lifestyle modifications, such as smoking cessation, DASH diet, and regular exercise, to reduce cardiovascular risk.",
+    "source_query": "Summarize page 65 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:29:50.144229Z"
+  },
+  "66": {
+    "summary": "Page 66 discusses the pathogenesis and progression of myocardial ischemia and infarction, focusing on STEMI and NSTEMI. Key concepts include subendocardial ischemia, plaque rupture, thrombus formation, and the importance of reperfusion within 3 hours to salvage myocardium. It highlights reversible injury within 20–30 minutes and irreversible damage if ischemia persists. Atherosclerosis, coronary obstruction, and myocardial changes such as mitochondrial swelling and glycogen granule disappearance are emphasized in acute coronary syndromes.",
+    "source_query": "Summarize page 66 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:30:54.230355Z"
+  },
+  "67": {
+    "summary": "The text describes the progression of myocardial infarction (MI) from early ischemic changes to tissue necrosis and eventual scar formation. Key stages include neutrophil infiltration, macrophage activity, and fibroblast-driven collagen deposition. Gross changes include mottling, yellow-tan softening, and red-gray margins, with histological markers like hypereosinophilia and loss of nuclei. Granulation tissue forms by 7-10 days, and scarring is complete by 2-8 weeks, marked by dense collagen deposition and tissue contraction.",
+    "source_query": "Summarize page 67 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:31:54.340145Z"
+  },
+  "68": {
+    "summary": "Page 68 discusses complications related to myocardial infarction (MI) and reperfusion therapy. Key points include reperfusion-induced microvascular injury, calcium overload leading to arrhythmias, and oxidative stress causing further myocardial damage. Clinical features such as silent infarcts, syncope, pulmonary edema, and hypotension are highlighted. Reperfusion can trigger apoptosis via mitochondrial permeability changes and inflammation mediated by neutrophils and reactive oxygen species. The text also contrasts stunned myocardium and myocardial hibernation, emphasizing differences in ischemic states and recovery potential.",
+    "source_query": "Summarize page 68 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:32:55.083084Z"
+  },
+  "69": {
+    "summary": "Page 69 discusses the localization of myocardial infarctions (MIs) using ECG findings, focusing on acute stages of STEMI and NSTEMI. It highlights specific coronary artery involvement, such as the right coronary artery (RCA) and left circumflex artery (LCX), and their associated ECG changes. Key points include ST elevation, depression, and R-wave patterns in various leads, as well as the challenges in identifying right ventricular ischemia. The text also mentions pathological changes in anterior, inferior, and posterior MIs over time.",
+    "source_query": "Summarize page 69 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:33:57.836360Z"
+  },
+  "70": {
+    "summary": "Page 70 discusses cardiac biomarkers, imaging techniques, and classifications of myocardial infarction (MI). Key biomarkers include Troponin I (Trop-I), which rises within 3 hours and remains elevated for 7–10 days, and CPK-MB, which peaks at 24 hours. Imaging methods like echocardiography, radionuclide scans, and MRI with gadolinium contrast help assess infarcted areas and ventricular function. MI is classified into six types, including spontaneous MI (Type 1), MI due to stent thrombosis (Type 4b), and MI associated with CABG (Type 5). These tools aid in diagnosis and management of MI cases.",
+    "source_query": "Summarize page 70 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:35:02.550572Z"
+  },
+  "71": {
+    "summary": "Page 71 outlines the complications and consequences of myocardial infarction (MI), emphasizing cardiac arrhythmias, ventricular aneurysms, thrombus formation, and contractile dysfunction. It discusses mechanisms such as ischemic cell automaticity, myocardial expansion, and fibrosis leading to aneurysms. Key complications include pulmonary edema, cardiogenic shock, cardiac rupture, and sudden cardiac death. Post-MI syndromes like Dressler's syndrome and pericarditis are also highlighted, with immune-mediated inflammation playing a role in chronic ischemic damage and fibrosis.",
+    "source_query": "Summarize page 71 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:36:11.185891Z"
+  },
+  "72": {
+    "summary": "Page 72 outlines the management of Acute Coronary Syndrome (ACS), emphasizing stabilization, risk stratification, and treatment strategies. Key steps include anticoagulation, dual antiplatelet therapy (DAPT), beta-blockers, and statins. High-risk patients (e.g., TIMI ≥ 3, GRACE > 109) require invasive strategies like angiography, while low-risk patients may follow conservative management. Statins and ACE inhibitors/ARBs are universally beneficial, with high-intensity statins reducing ischemic events and complications. Thrombolysis and reperfusion strategies differ based on risk and presentation (e.g., NSTE-ACS vs STEMI). Early intervention is critical for optimal outcomes.",
+    "source_query": "Summarize page 72 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:37:33.017773Z"
+  }
+}

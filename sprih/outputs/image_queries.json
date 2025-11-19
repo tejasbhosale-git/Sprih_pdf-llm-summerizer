@@ -1,0 +1,547 @@
+{
+  "17": {
+    "image_query": "diagram of jugular venous pulse waves and RA pressure",
+    "source_query": "Summarize page 17 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:28:48.702728Z"
+  },
+  "1": {
+    "image_query": "diagram of human organ systems and homeostasis",
+    "source_query": "Summarize page 1 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:09:45.820056Z"
+  },
+  "2": {
+    "image_query": "heart conduction system diagram with ECG waves",
+    "source_query": "Summarize page 2 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T17:53:05.920820Z"
+  },
+  "3": {
+    "image_query": "Wiggers diagram cardiac cycle pressure volume",
+    "source_query": "Summarize page 3 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:12:39.192415Z"
+  },
+  "4": {
+    "image_query": "diagram of cardiac output regulation factors",
+    "source_query": "Summarize page 4 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:14:02.298190Z"
+  },
+  "5": {
+    "image_query": "diagram of Starling forces and capillary fluid exchange",
+    "source_query": "Summarize page 5 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:15:44.731361Z"
+  },
+  "6": {
+    "image_query": "diagram of blood pressure regulation mechanisms",
+    "source_query": "Summarize page 6 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:17:07.156673Z"
+  },
+  "7": {
+    "image_query": "diagram of baroreceptor and chemoreceptor reflexes",
+    "source_query": "Summarize page 7 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:18:05.424601Z"
+  },
+  "8": {
+    "image_query": "chart of symptom progression over time",
+    "source_query": "Summarize page 8 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:19:01.934879Z"
+  },
+  "9": {
+    "image_query": "diagram of angina symptoms and diagnostic criteria",
+    "source_query": "Summarize page 9 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:19:53.915455Z"
+  },
+  "10": {
+    "image_query": "diagram of coronary vasospasm and angina triggers",
+    "source_query": "Summarize page 10 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:20:54.624296Z"
+  },
+  "11": {
+    "image_query": "syncope vs seizure diagnostic flowchart",
+    "source_query": "Summarize page 11 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:21:58.852003Z"
+  },
+  "12": {
+    "image_query": "diagram of physical examination techniques",
+    "source_query": "Summarize page 12 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:23:10.488614Z"
+  },
+  "13": {
+    "image_query": "diagram of arterial pulse examination sites",
+    "source_query": "Summarize page 13 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:25:05.571591Z"
+  },
+  "14": {
+    "image_query": "diagram of pulse pressure and pulse delay assessment",
+    "source_query": "Summarize page 14 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:25:58.209543Z"
+  },
+  "15": {
+    "image_query": "arterial pulse waveform with dicrotic notch",
+    "source_query": "Summarize page 15 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:26:51.354367Z"
+  },
+  "16": {
+    "image_query": "diagram of pulsus paradoxus mechanism",
+    "source_query": "Summarize page 16 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:27:45.625776Z"
+  },
+  "18": {
+    "image_query": "jugular venous pulse wave abnormalities diagram",
+    "source_query": "Summarize page 18 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:29:41.647714Z"
+  },
+  "19": {
+    "image_query": "diagram of apex beat variations in cardiac conditions",
+    "source_query": "Summarize page 19 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:30:35.011577Z"
+  },
+  "20": {
+    "image_query": "heart valve auscultation sites diagram",
+    "source_query": "Summarize page 20 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:31:28.245468Z"
+  },
+  "21": {
+    "image_query": "heart sound splitting diagram with respiration effects",
+    "source_query": "Summarize page 21 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:32:24.664834Z"
+  },
+  "22": {
+    "image_query": "heart valve leaflet movement diagram",
+    "source_query": "Summarize page 22 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:33:16.277175Z"
+  },
+  "23": {
+    "image_query": "diagram of ejection click in heart sounds",
+    "source_query": "Summarize page 23 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:34:13.604998Z"
+  },
+  "24": {
+    "image_query": "diagram of systolic murmur patterns and causes",
+    "source_query": "Summarize page 24 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:35:07.749590Z"
+  },
+  "25": {
+    "image_query": "diagram of heart murmurs types and causes",
+    "source_query": "Summarize page 25 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:36:01.022315Z"
+  },
+  "26": {
+    "image_query": "diagram of heart murmurs and respiration effects",
+    "source_query": "Summarize page 26 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:36:53.580696Z"
+  },
+  "27": {
+    "image_query": "medical diagnostic tools comparison chart",
+    "source_query": "Summarize page 27 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:37:43.234419Z"
+  },
+  "28": {
+    "image_query": "ECG heart rate calculation diagram",
+    "source_query": "Summarize page 28 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:38:34.694814Z"
+  },
+  "29": {
+    "image_query": "ECG lead placement and coronary artery territories diagram",
+    "source_query": "Summarize page 29 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:39:27.878747Z"
+  },
+  "30": {
+    "image_query": "ECG diagram showing P-wave and PR interval abnormalities",
+    "source_query": "Summarize page 30 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:40:19.696980Z"
+  },
+  "31": {
+    "image_query": "QRS morphology in RBBB vs LBBB diagram",
+    "source_query": "Summarize page 31 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:41:15.283065Z"
+  },
+  "32": {
+    "image_query": "ECG diagram showing ST elevation and depression patterns",
+    "source_query": "Summarize page 32 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:42:10.903170Z"
+  },
+  "33": {
+    "image_query": "ECG T-wave inversion and QT prolongation diagram",
+    "source_query": "Summarize page 33 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:43:09.014020Z"
+  },
+  "34": {
+    "image_query": "diagram of AV block types with PR interval changes",
+    "source_query": "Summarize page 34 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:43:55.132235Z"
+  },
+  "35": {
+    "image_query": "diagram of Mobitz Type II vs third-degree heart block",
+    "source_query": "Summarize page 35 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:44:50.161233Z"
+  },
+  "36": {
+    "image_query": "ECG showing atrial fibrillation vs normal sinus rhythm",
+    "source_query": "Summarize page 36 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:46:10.770018Z"
+  },
+  "37": {
+    "image_query": "ECG diagram of torsades de pointes sinusoidal waveforms",
+    "source_query": "Summarize page 37 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:49:09.575173Z"
+  },
+  "38": {
+    "image_query": "echocardiography color Doppler heart function diagram",
+    "source_query": "Summarize page 38 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:50:29.749693Z"
+  },
+  "39": {
+    "image_query": "diagram of heart failure causes and mechanisms",
+    "source_query": "Summarize page 39 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:54:10.701934Z"
+  },
+  "40": {
+    "image_query": "diagram of pericardium layers and sinuses",
+    "source_query": "Summarize page 40 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:57:41.435119Z"
+  },
+  "41": {
+    "image_query": "ECG changes in acute pericarditis",
+    "source_query": "Summarize page 41 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:01:40.913763Z"
+  },
+  "42": {
+    "image_query": "diagram of pericardial knock and diastolic filling abnormalities",
+    "source_query": "Summarize page 42 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:05:18.557403Z"
+  },
+  "43": {
+    "image_query": "echocardiogram showing cardiomyopathy types",
+    "source_query": "Summarize page 43 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:06:48.191944Z"
+  },
+  "44": {
+    "image_query": "echocardiogram showing dilated cardiomyopathy",
+    "source_query": "Summarize page 44 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:08:19.627875Z"
+  },
+  "45": {
+    "image_query": "echocardiogram showing restrictive cardiomyopathy features",
+    "source_query": "Summarize page 45 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:09:54.795395Z"
+  },
+  "46": {
+    "image_query": "echocardiogram showing asymmetric septal hypertrophy",
+    "source_query": "Summarize page 46 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:11:43.640126Z"
+  },
+  "47": {
+    "image_query": "echocardiography showing apical ballooning",
+    "source_query": "Summarize page 47 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T14:13:18.828664Z"
+  },
+  "48": {
+    "image_query": "diagram of acute rheumatic fever pathogenesis",
+    "source_query": "Summarize page 48 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:12:17.032129Z"
+  },
+  "49": {
+    "image_query": "rheumatic fever diagnosis and prophylaxis chart",
+    "source_query": "Summarize page 49 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:13:25.756925Z"
+  },
+  "50": {
+    "image_query": "infective endocarditis vegetation diagram",
+    "source_query": "Summarize page 50 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:14:35.479265Z"
+  },
+  "51": {
+    "image_query": "heart valve anatomy with papillary muscles and chordae tendineae",
+    "source_query": "Summarize page 51 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:15:43.473757Z"
+  },
+  "52": {
+    "image_query": "aortic stenosis classification diagram",
+    "source_query": "Summarize page 52 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:16:42.050108Z"
+  },
+  "53": {
+    "image_query": "diagram of aortic regurgitation pathophysiology",
+    "source_query": "Summarize page 53 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:17:38.680308Z"
+  },
+  "54": {
+    "image_query": "diagram of mitral stenosis pathophysiology",
+    "source_query": "Summarize page 54 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:18:36.841199Z"
+  },
+  "55": {
+    "image_query": "chest x-ray showing mitral stenosis features",
+    "source_query": "Summarize page 55 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:19:36.950989Z"
+  },
+  "56": {
+    "image_query": "diagram of mitral regurgitation blood flow",
+    "source_query": "Summarize page 56 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:20:39.213260Z"
+  },
+  "57": {
+    "image_query": "mitral valve prolapse echocardiogram diagram",
+    "source_query": "Summarize page 57 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:21:44.030414Z"
+  },
+  "58": {
+    "image_query": "diagram of tricuspid and pulmonary valve diseases",
+    "source_query": "Summarize page 58 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:22:46.803306Z"
+  },
+  "59": {
+    "image_query": "coronary artery supply diagram with ECG leads",
+    "source_query": "Summarize page 59 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:23:48.136119Z"
+  },
+  "60": {
+    "image_query": "diagram of coronary blood flow during systole vs diastole",
+    "source_query": "Summarize page 60 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:24:46.505192Z"
+  },
+  "61": {
+    "image_query": "diagram of plaque rupture in atherosclerosis",
+    "source_query": "Summarize page 61 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:25:49.480794Z"
+  },
+  "62": {
+    "image_query": "diagram of coronary artery ischemia mechanisms",
+    "source_query": "Summarize page 62 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:26:48.467142Z"
+  },
+  "63": {
+    "image_query": "ECG changes in stable vs unstable angina",
+    "source_query": "Summarize page 63 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:27:44.688469Z"
+  },
+  "64": {
+    "image_query": "myocardial perfusion imaging with technetium-99",
+    "source_query": "Summarize page 64 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:28:49.920333Z"
+  },
+  "65": {
+    "image_query": "coronary angiogram showing arterial blockages",
+    "source_query": "Summarize page 65 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:29:50.144229Z"
+  },
+  "66": {
+    "image_query": "diagram of STEMI vs NSTEMI pathogenesis",
+    "source_query": "Summarize page 66 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:30:54.230355Z"
+  },
+  "67": {
+    "image_query": "myocardial infarction histology timeline diagram",
+    "source_query": "Summarize page 67 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:31:54.340145Z"
+  },
+  "68": {
+    "image_query": "diagram of myocardial reperfusion injury mechanisms",
+    "source_query": "Summarize page 68 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:32:55.083084Z"
+  },
+  "69": {
+    "image_query": "ECG lead changes in STEMI and NSTEMI",
+    "source_query": "Summarize page 69 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:33:57.836360Z"
+  },
+  "70": {
+    "image_query": "cardiac biomarkers and myocardial infarction imaging",
+    "source_query": "Summarize page 70 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:35:02.550572Z"
+  },
+  "71": {
+    "image_query": "diagram of myocardial infarction complications",
+    "source_query": "Summarize page 71 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:36:11.185891Z"
+  },
+  "72": {
+    "image_query": "ACS management flowchart with TIMI and GRACE scores",
+    "source_query": "Summarize page 72 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T15:37:33.017773Z"
+  },
+  "73": {
+    "image_query": "STEMI reperfusion strategies diagram",
+    "source_query": "Summarize page 73 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:35:56.555775Z"
+  },
+  "74": {
+    "image_query": "diagram of heart failure mechanisms and sarcomere alignment",
+    "source_query": "Summarize page 74 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:36:37.357657Z"
+  },
+  "75": {
+    "image_query": "diagram of left vs right heart failure effects",
+    "source_query": "Summarize page 75 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:37:33.876214Z"
+  },
+  "76": {
+    "image_query": "diagram of acute decompensated heart failure mechanisms",
+    "source_query": "Summarize page 76 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:38:17.328529Z"
+  },
+  "77": {
+    "image_query": "RAAS pathway and natriuretic peptides diagram",
+    "source_query": "Summarize page 77 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:39:17.534762Z"
+  },
+  "78": {
+    "image_query": "ventricular remodeling and cardiac function curve",
+    "source_query": "Summarize page 78 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:40:20.078955Z"
+  },
+  "79": {
+    "image_query": "diagram of ADHF treatment and diagnostic tools",
+    "source_query": "Summarize page 79 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:41:21.545355Z"
+  },
+  "80": {
+    "image_query": "pharmacological management of chronic heart failure diagram",
+    "source_query": "Summarize page 80 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:42:16.280341Z"
+  },
+  "81": {
+    "image_query": "heart failure treatment algorithm diagram",
+    "source_query": "Summarize page 81 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:43:13.193604Z"
+  },
+  "82": {
+    "image_query": "angiogram showing renal artery stenosis",
+    "source_query": "Summarize page 82 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:44:13.643689Z"
+  },
+  "83": {
+    "image_query": "diagram of endocrine causes of hypertension",
+    "source_query": "Summarize page 83 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:49:23.219705Z"
+  },
+  "84": {
+    "image_query": "hypertensive emergency management flowchart",
+    "source_query": "Summarize page 84 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:50:03.294143Z"
+  },
+  "85": {
+    "image_query": "diagram of Stanford classification for aortic dissection",
+    "source_query": "Summarize page 85 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:50:43.988902Z"
+  },
+  "86": {
+    "image_query": "embryonic development stages diagram",
+    "source_query": "Summarize page 86 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:51:26.729176Z"
+  },
+  "87": {
+    "image_query": "diagram of heart tube development and cardiac looping",
+    "source_query": "Summarize page 87 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:48:36.772970Z"
+  },
+  "88": {
+    "image_query": "diagram of venous embryological development",
+    "source_query": "Summarize page 88 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:49:13.375034Z"
+  },
+  "89": {
+    "image_query": "diagram of pharyngeal arch arteries development",
+    "source_query": "Summarize page 89 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:49:57.007860Z"
+  },
+  "90": {
+    "image_query": "diagram of atrial and ventricular septum development",
+    "source_query": "Summarize page 90 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:50:38.451022Z"
+  },
+  "91": {
+    "image_query": "diagram of fetal vs neonatal circulation changes",
+    "source_query": "Summarize page 91 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:51:16.131767Z"
+  },
+  "92": {
+    "image_query": "chart of congenital heart disease types and prevalence",
+    "source_query": "Summarize page 92 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:52:01.126055Z"
+  },
+  "93": {
+    "image_query": "diagram of ventricular septal defect types",
+    "source_query": "Summarize page 93 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:52:56.428927Z"
+  },
+  "94": {
+    "image_query": "ventricular septal defect anatomy diagram",
+    "source_query": "Summarize page 94 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:53:32.319229Z"
+  },
+  "95": {
+    "image_query": "diagram of atrial septal defect types",
+    "source_query": "Summarize page 95 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:54:17.955118Z"
+  },
+  "96": {
+    "image_query": "diagram of PDA blood flow and treatment options",
+    "source_query": "Summarize page 96 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:54:59.210960Z"
+  },
+  "97": {
+    "image_query": "diagram of TAPVC types with snowman appearance",
+    "source_query": "Summarize page 97 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:55:45.310657Z"
+  },
+  "98": {
+    "image_query": "egg on string chest x-ray transposition of great arteries",
+    "source_query": "Summarize page 98 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:56:28.697499Z"
+  },
+  "99": {
+    "image_query": "X-ray showing inferior rib notching in coarctation of the aorta",
+    "source_query": "Summarize page 99 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:57:10.636958Z"
+  },
+  "100": {
+    "image_query": "box-shaped heart X-ray tricuspid atresia",
+    "source_query": "Summarize page 100 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:57:53.134209Z"
+  },
+  "101": {
+    "image_query": "diagram of Tetralogy of Fallot pathophysiology",
+    "source_query": "Summarize page 101 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:58:28.016116Z"
+  },
+  "102": {
+    "image_query": "boot-shaped heart diagram Tetralogy of Fallot",
+    "source_query": "Summarize page 102 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:59:05.902018Z"
+  },
+  "103": {
+    "image_query": "pharmacokinetics absorption distribution metabolism excretion diagram",
+    "source_query": "Summarize page 103 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T12:59:51.781646Z"
+  },
+  "105": {
+    "image_query": "anatomy and radiology imaging techniques comparison",
+    "source_query": "Summarize page 105 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:03:05.821655Z"
+  },
+  "106": {
+    "image_query": "heart anatomy showing borders and surfaces",
+    "source_query": "Summarize page 106 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:03:49.225158Z"
+  },
+  "107": {
+    "image_query": "diagram of right atrium and ventricle anatomy",
+    "source_query": "Summarize page 107 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:04:32.432571Z"
+  },
+  "108": {
+    "image_query": "diagram of coronary artery dominance types",
+    "source_query": "Summarize page 108 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:05:15.031186Z"
+  },
+  "109": {
+    "image_query": "diagram of coronary sinus and tributary veins",
+    "source_query": "Summarize page 109 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:05:56.954228Z"
+  },
+  "110": {
+    "image_query": "surgical aseptic technique diagram",
+    "source_query": "Summarize page 110 and produce flashcards and an illustrative image query.",
+    "updated_at": "2025-11-19T13:06:45.695788Z"
+  }
+}
